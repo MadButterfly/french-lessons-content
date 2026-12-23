@@ -1,0 +1,407 @@
+{
+  "id": "06-rue",
+  "order": 6,
+  "type": "text",
+  "title": "Dans la rue",
+  "topic": "Asking the way",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "05-hotel",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Excuse me, madam. Where is the museum, please?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Excusez-moi", "g": "excuse me", "card": {"fr": "excusez-moi", "en": "excuse me"} },
+        { "t": ",", "punct": true },
+        { "t": "madame", "g": "madam" },
+        { "t": ".", "punct": true },
+        { "t": "Où", "g": "where", "card": {"fr": "où est", "en": "where is"} },
+        { "t": "est", "g": "is", "card": {"fr": "où est", "en": "where is"} },
+        { "t": "le", "g": "the" },
+        { "t": "musée", "g": "museum" },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— The Musée d'Orsay? It's straight on, then left.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Le", "g": "the" },
+        { "t": "musée", "g": "museum" },
+        { "t": "d'Orsay", "g": "d'Orsay (a museum)" },
+        { "t": "?", "punct": true },
+        { "t": "C'est", "g": "it is" },
+        { "t": "tout", "g": "very", "card": {"fr": "tout droit", "en": "straight on"} },
+        { "t": "droit", "g": "straight", "card": {"fr": "tout droit", "en": "straight on"} },
+        { "t": ",", "punct": true },
+        { "t": "puis", "g": "then" },
+        { "t": "à", "g": "to / at", "card": {"fr": "à gauche", "en": "on the left"} },
+        { "t": "gauche", "g": "left", "card": {"fr": "à gauche", "en": "on the left"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Straight on, then left… Is it far?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Tout", "g": "very", "card": {"fr": "tout droit", "en": "straight on"} },
+        { "t": "droit", "g": "straight", "card": {"fr": "tout droit", "en": "straight on"} },
+        { "t": ",", "punct": true },
+        { "t": "puis", "g": "then" },
+        { "t": "à", "g": "to / at", "card": {"fr": "à gauche", "en": "on the left"} },
+        { "t": "gauche", "g": "left", "card": {"fr": "à gauche", "en": "on the left"} },
+        { "t": "…", "punct": true },
+        { "t": "C'est", "g": "it is", "card": {"fr": "c'est loin ?", "en": "is it far?"} },
+        { "t": "loin", "g": "far", "card": {"fr": "c'est loin ?", "en": "is it far?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, it's very near. Ten minutes on foot.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is", "card": {"fr": "c'est tout près", "en": "it's very near"} },
+        { "t": "tout", "g": "very", "card": {"fr": "c'est tout près", "en": "it's very near"} },
+        { "t": "près", "g": "near", "card": {"fr": "c'est tout près", "en": "it's very near"} },
+        { "t": ".", "punct": true },
+        { "t": "Dix", "g": "ten" },
+        { "t": "minutes", "g": "minutes" },
+        { "t": "à", "g": "to / at", "card": {"fr": "à pied", "en": "on foot"} },
+        { "t": "pied", "g": "foot", "card": {"fr": "à pied", "en": "on foot"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Do I take the first street on the left?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I" },
+        { "t": "prends", "g": "take" },
+        { "t": "la", "g": "the", "card": {"fr": "la première rue à gauche", "en": "the first street on the left"} },
+        { "t": "première", "g": "first", "card": {"fr": "la première rue à gauche", "en": "the first street on the left"} },
+        { "t": "rue", "g": "street", "card": {"fr": "la première rue à gauche", "en": "the first street on the left"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "la première rue à gauche", "en": "the first street on the left"} },
+        { "t": "gauche", "g": "left", "card": {"fr": "la première rue à gauche", "en": "the first street on the left"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, the second. After the bridge.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "la", "g": "the" },
+        { "t": "deuxième", "g": "second" },
+        { "t": ".", "punct": true },
+        { "t": "Après", "g": "after" },
+        { "t": "le", "g": "the" },
+        { "t": "pont", "g": "bridge" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And after the bridge?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "après", "g": "after" },
+        { "t": "le", "g": "the" },
+        { "t": "pont", "g": "bridge" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— You cross the street, and the museum is opposite.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous traversez la rue", "en": "you cross the street"} },
+        { "t": "traversez", "g": "cross", "card": {"fr": "vous traversez la rue", "en": "you cross the street"} },
+        { "t": "la", "g": "the", "card": {"fr": "vous traversez la rue", "en": "you cross the street"} },
+        { "t": "rue", "g": "street", "card": {"fr": "vous traversez la rue", "en": "you cross the street"} },
+        { "t": ",", "punct": true },
+        { "t": "et", "g": "and" },
+        { "t": "le", "g": "the" },
+        { "t": "musée", "g": "museum" },
+        { "t": "est", "g": "is" },
+        { "t": "en", "g": "in", "card": {"fr": "en face", "en": "opposite"} },
+        { "t": "face", "g": "face", "card": {"fr": "en face", "en": "opposite"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you! And the toilets?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": "!", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "les", "g": "the", "card": {"fr": "les toilettes", "en": "the toilets"} },
+        { "t": "toilettes", "g": "toilets", "card": {"fr": "les toilettes", "en": "the toilets"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Over there, on the right, next to the café.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Là-bas", "g": "over there", "card": {"fr": "là-bas", "en": "over there"} },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at", "card": {"fr": "à droite", "en": "on the right"} },
+        { "t": "droite", "g": "right", "card": {"fr": "à droite", "en": "on the right"} },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at", "card": {"fr": "à côté du", "en": "next to the"} },
+        { "t": "côté", "g": "side", "card": {"fr": "à côté du", "en": "next to the"} },
+        { "t": "du", "g": "some", "card": {"fr": "à côté du", "en": "next to the"} },
+        { "t": "café", "g": "coffee" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you very much, have a good day!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you", "card": {"fr": "merci beaucoup", "en": "thank you very much"} },
+        { "t": "beaucoup", "g": "very much", "card": {"fr": "merci beaucoup", "en": "thank you very much"} },
+        { "t": ",", "punct": true },
+        { "t": "bonne", "g": "good", "card": {"fr": "bonne journée", "en": "have a good day"} },
+        { "t": "journée", "g": "day", "card": {"fr": "bonne journée", "en": "have a good day"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Excuse me, sir, I'm lost. Where are we?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Pardon", "g": "sorry" },
+        { "t": ",", "punct": true },
+        { "t": "monsieur", "g": "sir" },
+        { "t": ",", "punct": true },
+        { "t": "je", "g": "I", "card": {"fr": "je suis perdue", "en": "I'm lost"} },
+        { "t": "suis", "g": "am", "card": {"fr": "je suis perdue", "en": "I'm lost"} },
+        { "t": "perdue", "g": "lost", "card": {"fr": "je suis perdue", "en": "I'm lost"} },
+        { "t": ".", "punct": true },
+        { "t": "Nous", "g": "we", "card": {"fr": "nous sommes où ?", "en": "where are we?"} },
+        { "t": "sommes", "g": "are", "card": {"fr": "nous sommes où ?", "en": "where are we?"} },
+        { "t": "où", "g": "where", "card": {"fr": "nous sommes où ?", "en": "where are we?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Here, place de la Concorde.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Ici", "g": "here" },
+        { "t": ",", "punct": true },
+        { "t": "place", "g": "place" },
+        { "t": "de", "g": "of / from" },
+        { "t": "la", "g": "the" },
+        { "t": "Concorde", "g": "Concorde (a square)" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Where is the Eiffel Tower?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Où", "g": "where", "card": {"fr": "où est", "en": "where is"} },
+        { "t": "est", "g": "is", "card": {"fr": "où est", "en": "where is"} },
+        { "t": "la", "g": "the" },
+        { "t": "tour", "g": "tower" },
+        { "t": "Eiffel", "g": "Eiffel" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Oh, it's far! Take the bus or the metro.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oh", "g": "oh" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is", "card": {"fr": "c'est loin", "en": "it's far"} },
+        { "t": "loin", "g": "far", "card": {"fr": "c'est loin", "en": "it's far"} },
+        { "t": "!", "punct": true },
+        { "t": "Prenez", "g": "take", "card": {"fr": "prenez le bus", "en": "take the bus"} },
+        { "t": "le", "g": "the", "card": {"fr": "prenez le bus", "en": "take the bus"} },
+        { "t": "bus", "g": "bus", "card": {"fr": "prenez le bus", "en": "take the bus"} },
+        { "t": "ou", "g": "or" },
+        { "t": "le", "g": "the" },
+        { "t": "métro", "g": "metro" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Where is the bus stop?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Où", "g": "where", "card": {"fr": "où est l'arrêt de bus ?", "en": "where is the bus stop?"} },
+        { "t": "est", "g": "is", "card": {"fr": "où est l'arrêt de bus ?", "en": "where is the bus stop?"} },
+        { "t": "l'arrêt", "g": "the stop", "card": {"fr": "où est l'arrêt de bus ?", "en": "where is the bus stop?"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "où est l'arrêt de bus ?", "en": "where is the bus stop?"} },
+        { "t": "bus", "g": "bus", "card": {"fr": "où est l'arrêt de bus ?", "en": "where is the bus stop?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— At the corner of the street, on the left, in front of the pharmacy.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Au", "g": "to the / at the", "card": {"fr": "au coin de la rue", "en": "at the corner of the street"} },
+        { "t": "coin", "g": "corner", "card": {"fr": "au coin de la rue", "en": "at the corner of the street"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "au coin de la rue", "en": "at the corner of the street"} },
+        { "t": "la", "g": "the", "card": {"fr": "au coin de la rue", "en": "at the corner of the street"} },
+        { "t": "rue", "g": "street", "card": {"fr": "au coin de la rue", "en": "at the corner of the street"} },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at", "card": {"fr": "à gauche", "en": "on the left"} },
+        { "t": "gauche", "g": "left", "card": {"fr": "à gauche", "en": "on the left"} },
+        { "t": ",", "punct": true },
+        { "t": "devant", "g": "in front of" },
+        { "t": "la", "g": "the" },
+        { "t": "pharmacie", "g": "pharmacy" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is there a cash machine near here?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "un distributeur de billets", "en": "a cash machine"} },
+        { "t": "distributeur", "g": "machine", "card": {"fr": "un distributeur de billets", "en": "a cash machine"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "un distributeur de billets", "en": "a cash machine"} },
+        { "t": "billets", "g": "banknotes / tickets", "card": {"fr": "un distributeur de billets", "en": "a cash machine"} },
+        { "t": "près", "g": "near", "card": {"fr": "près d'ici", "en": "near here"} },
+        { "t": "d'ici", "g": "from here", "card": {"fr": "près d'ici", "en": "near here"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, at the bank, just over there.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at" },
+        { "t": "la", "g": "the" },
+        { "t": "banque", "g": "bank" },
+        { "t": ",", "punct": true },
+        { "t": "juste", "g": "just" },
+        { "t": "là-bas", "g": "over there", "card": {"fr": "là-bas", "en": "over there"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Can you show me on the map?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous pouvez me montrer sur le plan ?", "en": "can you show me on the map?"} },
+        { "t": "pouvez", "g": "can", "card": {"fr": "vous pouvez me montrer sur le plan ?", "en": "can you show me on the map?"} },
+        { "t": "me", "g": "me", "card": {"fr": "vous pouvez me montrer sur le plan ?", "en": "can you show me on the map?"} },
+        { "t": "montrer", "g": "show", "card": {"fr": "vous pouvez me montrer sur le plan ?", "en": "can you show me on the map?"} },
+        { "t": "sur", "g": "on", "card": {"fr": "vous pouvez me montrer sur le plan ?", "en": "can you show me on the map?"} },
+        { "t": "le", "g": "the", "card": {"fr": "vous pouvez me montrer sur le plan ?", "en": "can you show me on the map?"} },
+        { "t": "plan", "g": "map", "card": {"fr": "vous pouvez me montrer sur le plan ?", "en": "can you show me on the map?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Of course. We're here, and the bank is there.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bien", "g": "well", "card": {"fr": "bien sûr", "en": "of course"} },
+        { "t": "sûr", "g": "sure", "card": {"fr": "bien sûr", "en": "of course"} },
+        { "t": ".", "punct": true },
+        { "t": "Nous", "g": "we" },
+        { "t": "sommes", "g": "are" },
+        { "t": "ici", "g": "here" },
+        { "t": ",", "punct": true },
+        { "t": "et", "g": "and" },
+        { "t": "la", "g": "the" },
+        { "t": "banque", "g": "bank" },
+        { "t": "est", "g": "is" },
+        { "t": "là", "g": "there" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you, you're very kind!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ",", "punct": true },
+        { "t": "vous", "g": "you", "card": {"fr": "vous êtes très gentil", "en": "you're very kind"} },
+        { "t": "êtes", "g": "are", "card": {"fr": "vous êtes très gentil", "en": "you're very kind"} },
+        { "t": "très", "g": "very", "card": {"fr": "vous êtes très gentil", "en": "you're very kind"} },
+        { "t": "gentil", "g": "kind", "card": {"fr": "vous êtes très gentil", "en": "you're very kind"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— You're welcome. Enjoy your visit!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je vous en prie", "en": "you're welcome"} },
+        { "t": "vous", "g": "you", "card": {"fr": "je vous en prie", "en": "you're welcome"} },
+        { "t": "en", "g": "in", "card": {"fr": "je vous en prie", "en": "you're welcome"} },
+        { "t": "prie", "g": "pray", "card": {"fr": "je vous en prie", "en": "you're welcome"} },
+        { "t": ".", "punct": true },
+        { "t": "Bonne", "g": "good", "card": {"fr": "bonne visite", "en": "enjoy your visit"} },
+        { "t": "visite", "g": "visit", "card": {"fr": "bonne visite", "en": "enjoy your visit"} },
+        { "t": "!", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "où est",
+      "en": "where is",
+      "example": "Où est la gare\u00a0?"
+    },
+    {
+      "fr": "tout droit",
+      "en": "straight on",
+      "example": "Allez tout droit."
+    },
+    {
+      "fr": "à gauche",
+      "en": "on the left",
+      "example": "La gare est à gauche."
+    },
+    {
+      "fr": "à droite",
+      "en": "on the right",
+      "example": "Le café est à droite."
+    },
+    {
+      "fr": "loin",
+      "en": "far",
+      "example": "C'est loin\u00a0?"
+    },
+    {
+      "fr": "près",
+      "en": "near",
+      "example": "L'hôtel est près de la gare."
+    },
+    {
+      "fr": "là-bas",
+      "en": "over there",
+      "example": "Le métro est là-bas."
+    },
+    {
+      "fr": "les toilettes",
+      "en": "the toilets",
+      "example": "Où sont les toilettes\u00a0?"
+    }
+  ]
+}

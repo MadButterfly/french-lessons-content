@@ -1,0 +1,365 @@
+{
+  "id": "02-combien",
+  "order": 2,
+  "type": "text",
+  "title": "Combien\u00a0?",
+  "topic": "Numbers and prices",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "01-bonjour",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Hello! Excuse me, how much are the postcards?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonjour", "g": "hello" },
+        { "t": "!", "punct": true },
+        { "t": "Excusez-moi", "g": "excuse me", "card": {"fr": "excusez-moi", "en": "excuse me"} },
+        { "t": ",", "punct": true },
+        { "t": "les", "g": "the" },
+        { "t": "cartes", "g": "cards" },
+        { "t": "postales", "g": "postal" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is", "card": {"fr": "c'est combien ?", "en": "how much is it?"} },
+        { "t": "combien", "g": "how much", "card": {"fr": "c'est combien ?", "en": "how much is it?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Two euros a card.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Deux", "g": "two" },
+        { "t": "euros", "g": "euros" },
+        { "t": "la", "g": "the" },
+        { "t": "carte", "g": "card / menu" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And the stamps?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "les", "g": "the" },
+        { "t": "timbres", "g": "stamps" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— A stamp for England is two euros ten.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Un", "g": "a / one" },
+        { "t": "timbre", "g": "stamp" },
+        { "t": "pour", "g": "for / to" },
+        { "t": "l'Angleterre", "g": "England" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "deux", "g": "two" },
+        { "t": "euros", "g": "euros" },
+        { "t": "dix", "g": "ten" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— So, three cards and three stamps, please.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Alors", "g": "then" },
+        { "t": ",", "punct": true },
+        { "t": "trois", "g": "three" },
+        { "t": "cartes", "g": "cards" },
+        { "t": "et", "g": "and" },
+        { "t": "trois", "g": "three" },
+        { "t": "timbres", "g": "stamps" },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Three cards, six euros. Three stamps, six euros thirty.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Trois", "g": "three" },
+        { "t": "cartes", "g": "cards" },
+        { "t": ",", "punct": true },
+        { "t": "six", "g": "six" },
+        { "t": "euros", "g": "euros" },
+        { "t": ".", "punct": true },
+        { "t": "Trois", "g": "three" },
+        { "t": "timbres", "g": "stamps" },
+        { "t": ",", "punct": true },
+        { "t": "six", "g": "six" },
+        { "t": "euros", "g": "euros" },
+        { "t": "trente", "g": "thirty" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Sixteen?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Seize", "g": "sixteen" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, six. Six euros thirty.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "six", "g": "six" },
+        { "t": ".", "punct": true },
+        { "t": "Six", "g": "six" },
+        { "t": "euros", "g": "euros" },
+        { "t": "trente", "g": "thirty" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Sorry, how much is that altogether?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Pardon", "g": "sorry" },
+        { "t": ",", "punct": true },
+        { "t": "ça", "g": "that", "card": {"fr": "ça fait combien en tout ?", "en": "how much is that altogether?"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "ça fait combien en tout ?", "en": "how much is that altogether?"} },
+        { "t": "combien", "g": "how much", "card": {"fr": "ça fait combien en tout ?", "en": "how much is that altogether?"} },
+        { "t": "en", "g": "in", "card": {"fr": "ça fait combien en tout ?", "en": "how much is that altogether?"} },
+        { "t": "tout", "g": "very", "card": {"fr": "ça fait combien en tout ?", "en": "how much is that altogether?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Twelve euros thirty, madam.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Douze", "g": "twelve" },
+        { "t": "euros", "g": "euros" },
+        { "t": "trente", "g": "thirty" },
+        { "t": ",", "punct": true },
+        { "t": "madame", "g": "madam" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Do you take cards?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous acceptez la carte ?", "en": "do you take cards?"} },
+        { "t": "acceptez", "g": "accept", "card": {"fr": "vous acceptez la carte ?", "en": "do you take cards?"} },
+        { "t": "la", "g": "the", "card": {"fr": "vous acceptez la carte ?", "en": "do you take cards?"} },
+        { "t": "carte", "g": "card / menu", "card": {"fr": "vous acceptez la carte ?", "en": "do you take cards?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, sorry, cash only.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "désolé", "g": "sorry" },
+        { "t": ",", "punct": true },
+        { "t": "seulement", "g": "only", "card": {"fr": "seulement en espèces", "en": "cash only"} },
+        { "t": "en", "g": "in", "card": {"fr": "seulement en espèces", "en": "cash only"} },
+        { "t": "espèces", "g": "cash", "card": {"fr": "seulement en espèces", "en": "cash only"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— No problem. Here's twenty euros.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Pas", "g": "not (ne … pas)", "card": {"fr": "pas de problème", "en": "no problem"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "pas de problème", "en": "no problem"} },
+        { "t": "problème", "g": "problem", "card": {"fr": "pas de problème", "en": "no problem"} },
+        { "t": ".", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": "vingt", "g": "twenty" },
+        { "t": "euros", "g": "euros" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. And here's seven euros seventy.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "voilà", "g": "here you are" },
+        { "t": "sept", "g": "seven" },
+        { "t": "euros", "g": "euros" },
+        { "t": "soixante-dix", "g": "seventy" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you! Is there a postbox near here?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": "!", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "une", "g": "a", "card": {"fr": "une boîte aux lettres", "en": "a postbox"} },
+        { "t": "boîte", "g": "box", "card": {"fr": "une boîte aux lettres", "en": "a postbox"} },
+        { "t": "aux", "g": "to the", "card": {"fr": "une boîte aux lettres", "en": "a postbox"} },
+        { "t": "lettres", "g": "letters", "card": {"fr": "une boîte aux lettres", "en": "a postbox"} },
+        { "t": "près", "g": "near", "card": {"fr": "près d'ici", "en": "near here"} },
+        { "t": "d'ici", "g": "from here", "card": {"fr": "près d'ici", "en": "near here"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, in front of the bakery, fifty metres away.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "devant", "g": "in front of" },
+        { "t": "la", "g": "the" },
+        { "t": "boulangerie", "g": "bakery" },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at" },
+        { "t": "cinquante", "g": "fifty" },
+        { "t": "mètres", "g": "metres" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Hello! How much are the strawberries?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonjour", "g": "hello" },
+        { "t": "!", "punct": true },
+        { "t": "Les", "g": "the" },
+        { "t": "fraises", "g": "strawberries" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is", "card": {"fr": "c'est combien ?", "en": "how much is it?"} },
+        { "t": "combien", "g": "how much", "card": {"fr": "c'est combien ?", "en": "how much is it?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Five euros a punnet.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Cinq", "g": "five" },
+        { "t": "euros", "g": "euros" },
+        { "t": "la", "g": "the" },
+        { "t": "barquette", "g": "punnet" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Oh, that's expensive! And the apples?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oh", "g": "oh" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is", "card": {"fr": "c'est cher", "en": "it's expensive"} },
+        { "t": "cher", "g": "expensive", "card": {"fr": "c'est cher", "en": "it's expensive"} },
+        { "t": "!", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "les", "g": "the" },
+        { "t": "pommes", "g": "apples" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Three euros a kilo.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Trois", "g": "three" },
+        { "t": "euros", "g": "euros" },
+        { "t": "le", "g": "the", "card": {"fr": "le kilo", "en": "a kilo"} },
+        { "t": "kilo", "g": "kilo", "card": {"fr": "le kilo", "en": "a kilo"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— A kilo of apples, please.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Un", "g": "a / one", "card": {"fr": "un kilo de", "en": "a kilo of"} },
+        { "t": "kilo", "g": "kilo", "card": {"fr": "un kilo de", "en": "a kilo of"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "un kilo de", "en": "a kilo of"} },
+        { "t": "pommes", "g": "apples" },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Here you are, three euros. Thank you, and have a good day!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": ",", "punct": true },
+        { "t": "trois", "g": "three" },
+        { "t": "euros", "g": "euros" },
+        { "t": ".", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ",", "punct": true },
+        { "t": "et", "g": "and" },
+        { "t": "bonne", "g": "good", "card": {"fr": "bonne journée", "en": "have a good day"} },
+        { "t": "journée", "g": "day", "card": {"fr": "bonne journée", "en": "have a good day"} },
+        { "t": "!", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "c'est combien ?",
+      "en": "how much is it?",
+      "example": "C'est combien, le croissant\u00a0?"
+    },
+    {
+      "fr": "oui",
+      "en": "yes",
+      "example": "Oui, merci."
+    },
+    {
+      "fr": "non",
+      "en": "no",
+      "example": "Non, merci."
+    },
+    {
+      "fr": "deux",
+      "en": "two",
+      "example": "Un café et deux croissants, s'il vous plaît."
+    },
+    {
+      "fr": "trois",
+      "en": "three",
+      "example": "Une, deux, trois\u00a0!"
+    },
+    {
+      "fr": "six",
+      "en": "six",
+      "example": "Cinq ou six euros\u00a0?"
+    },
+    {
+      "fr": "seize",
+      "en": "sixteen",
+      "example": "Seize\u00a0? Non, six\u00a0!"
+    },
+    {
+      "fr": "vingt",
+      "en": "twenty",
+      "example": "Vingt euros\u00a0? C'est cher\u00a0!"
+    }
+  ]
+}

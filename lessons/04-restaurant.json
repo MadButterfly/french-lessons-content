@@ -1,0 +1,391 @@
+{
+  "id": "04-restaurant",
+  "order": 4,
+  "type": "text",
+  "title": "Au restaurant",
+  "topic": "A table, the menu and the bill",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "03-cafe",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Good evening! A table for two, please.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonsoir", "g": "good evening" },
+        { "t": "!", "punct": true },
+        { "t": "Une", "g": "a", "card": {"fr": "une table pour deux", "en": "a table for two"} },
+        { "t": "table", "g": "table", "card": {"fr": "une table pour deux", "en": "a table for two"} },
+        { "t": "pour", "g": "for / to", "card": {"fr": "une table pour deux", "en": "a table for two"} },
+        { "t": "deux", "g": "two", "card": {"fr": "une table pour deux", "en": "a table for two"} },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Have you booked?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous avez réservé ?", "en": "have you booked?"} },
+        { "t": "avez", "g": "have", "card": {"fr": "vous avez réservé ?", "en": "have you booked?"} },
+        { "t": "réservé", "g": "booked", "card": {"fr": "vous avez réservé ?", "en": "have you booked?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, sorry. Is that possible?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "désolée", "g": "sorry" },
+        { "t": ".", "punct": true },
+        { "t": "C'est", "g": "it is", "card": {"fr": "c'est possible ?", "en": "is that possible?"} },
+        { "t": "possible", "g": "possible", "card": {"fr": "c'est possible ?", "en": "is that possible?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, there's a table on the terrace or inside.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "il", "g": "it / he", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "une", "g": "a" },
+        { "t": "table", "g": "table" },
+        { "t": "en", "g": "in", "card": {"fr": "en terrasse", "en": "on the terrace"} },
+        { "t": "terrasse", "g": "terrace", "card": {"fr": "en terrasse", "en": "on the terrace"} },
+        { "t": "ou", "g": "or" },
+        { "t": "à", "g": "to / at", "card": {"fr": "à l'intérieur", "en": "inside"} },
+        { "t": "l'intérieur", "g": "the inside", "card": {"fr": "à l'intérieur", "en": "inside"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Inside, please. It's cold!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "À", "g": "to / at", "card": {"fr": "à l'intérieur", "en": "inside"} },
+        { "t": "l'intérieur", "g": "the inside", "card": {"fr": "à l'intérieur", "en": "inside"} },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il fait froid", "en": "it's cold"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "il fait froid", "en": "it's cold"} },
+        { "t": "froid", "g": "cold", "card": {"fr": "il fait froid", "en": "it's cold"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Of course. Here's the menu.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bien", "g": "well", "card": {"fr": "bien sûr", "en": "of course"} },
+        { "t": "sûr", "g": "sure", "card": {"fr": "bien sûr", "en": "of course"} },
+        { "t": ".", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": "la", "g": "the", "card": {"fr": "la carte", "en": "the menu"} },
+        { "t": "carte", "g": "card / menu", "card": {"fr": "la carte", "en": "the menu"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. What's the dish of the day?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Quel", "g": "which" },
+        { "t": "est", "g": "is" },
+        { "t": "le", "g": "the", "card": {"fr": "le plat du jour", "en": "the dish of the day"} },
+        { "t": "plat", "g": "dish / main course", "card": {"fr": "le plat du jour", "en": "the dish of the day"} },
+        { "t": "du", "g": "some", "card": {"fr": "le plat du jour", "en": "the dish of the day"} },
+        { "t": "jour", "g": "day", "card": {"fr": "le plat du jour", "en": "the dish of the day"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Roast chicken with chips.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le poulet rôti", "en": "roast chicken"} },
+        { "t": "poulet", "g": "chicken", "card": {"fr": "le poulet rôti", "en": "roast chicken"} },
+        { "t": "rôti", "g": "roast", "card": {"fr": "le poulet rôti", "en": "roast chicken"} },
+        { "t": "avec", "g": "with" },
+        { "t": "des", "g": "some" },
+        { "t": "frites", "g": "chips" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And do you have a set menu?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "vous", "g": "you", "card": {"fr": "vous avez un menu ?", "en": "do you have a set menu?"} },
+        { "t": "avez", "g": "have", "card": {"fr": "vous avez un menu ?", "en": "do you have a set menu?"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "vous avez un menu ?", "en": "do you have a set menu?"} },
+        { "t": "menu", "g": "set menu", "card": {"fr": "vous avez un menu ?", "en": "do you have a set menu?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes: starter, main course and dessert for twenty-five euros.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ":", "punct": true },
+        { "t": "entrée", "g": "starter" },
+        { "t": ",", "punct": true },
+        { "t": "plat", "g": "dish / main course" },
+        { "t": "et", "g": "and" },
+        { "t": "dessert", "g": "dessert" },
+        { "t": "pour", "g": "for / to" },
+        { "t": "vingt-cinq", "g": "twenty-five" },
+        { "t": "euros", "g": "euros" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— I'd like the set menu. As a starter, the salad, without nuts. I'm allergic.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je voudrais", "en": "I would like"} },
+        { "t": "voudrais", "g": "would like", "card": {"fr": "je voudrais", "en": "I would like"} },
+        { "t": "le", "g": "the" },
+        { "t": "menu", "g": "set menu" },
+        { "t": ".", "punct": true },
+        { "t": "En", "g": "in" },
+        { "t": "entrée", "g": "starter" },
+        { "t": ",", "punct": true },
+        { "t": "la", "g": "the" },
+        { "t": "salade", "g": "salad" },
+        { "t": ",", "punct": true },
+        { "t": "sans", "g": "without" },
+        { "t": "noix", "g": "nuts" },
+        { "t": ".", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je suis allergique", "en": "I'm allergic"} },
+        { "t": "suis", "g": "am", "card": {"fr": "je suis allergique", "en": "I'm allergic"} },
+        { "t": "allergique", "g": "allergic", "card": {"fr": "je suis allergique", "en": "I'm allergic"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— OK, without nuts. And for the main course?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "D'accord", "g": "OK", "card": {"fr": "d'accord", "en": "OK"} },
+        { "t": ",", "punct": true },
+        { "t": "sans", "g": "without" },
+        { "t": "noix", "g": "nuts" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "comme", "g": "as", "card": {"fr": "comme plat ?", "en": "for the main course?"} },
+        { "t": "plat", "g": "dish / main course", "card": {"fr": "comme plat ?", "en": "for the main course?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— The chicken, please.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Le", "g": "the" },
+        { "t": "poulet", "g": "chicken" },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Very good. And to drink?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Très", "g": "very" },
+        { "t": "bien", "g": "well" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "à", "g": "to / at", "card": {"fr": "à boire ?", "en": "to drink?"} },
+        { "t": "boire", "g": "drink", "card": {"fr": "à boire ?", "en": "to drink?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— A jug of tap water and a glass of red wine.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Une", "g": "a", "card": {"fr": "une carafe d'eau", "en": "a jug of tap water"} },
+        { "t": "carafe", "g": "jug", "card": {"fr": "une carafe d'eau", "en": "a jug of tap water"} },
+        { "t": "d'eau", "g": "of water", "card": {"fr": "une carafe d'eau", "en": "a jug of tap water"} },
+        { "t": "et", "g": "and" },
+        { "t": "un", "g": "a / one", "card": {"fr": "un verre de vin rouge", "en": "a glass of red wine"} },
+        { "t": "verre", "g": "glass", "card": {"fr": "un verre de vin rouge", "en": "a glass of red wine"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "un verre de vin rouge", "en": "a glass of red wine"} },
+        { "t": "vin", "g": "wine", "card": {"fr": "un verre de vin rouge", "en": "a glass of red wine"} },
+        { "t": "rouge", "g": "red", "card": {"fr": "un verre de vin rouge", "en": "a glass of red wine"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Here you are. Enjoy your meal!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": ".", "punct": true },
+        { "t": "Bon", "g": "good / right", "card": {"fr": "bon appétit", "en": "enjoy your meal"} },
+        { "t": "appétit", "g": "appetite", "card": {"fr": "bon appétit", "en": "enjoy your meal"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is everything all right?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Tout", "g": "very", "card": {"fr": "tout se passe bien ?", "en": "is everything all right?"} },
+        { "t": "se", "g": "itself", "card": {"fr": "tout se passe bien ?", "en": "is everything all right?"} },
+        { "t": "passe", "g": "goes", "card": {"fr": "tout se passe bien ?", "en": "is everything all right?"} },
+        { "t": "bien", "g": "well", "card": {"fr": "tout se passe bien ?", "en": "is everything all right?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, it's delicious, thank you!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is", "card": {"fr": "c'est délicieux", "en": "it's delicious"} },
+        { "t": "délicieux", "g": "delicious", "card": {"fr": "c'est délicieux", "en": "it's delicious"} },
+        { "t": ",", "punct": true },
+        { "t": "merci", "g": "thank you" },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— A dessert? A coffee?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Un", "g": "a / one" },
+        { "t": "dessert", "g": "dessert" },
+        { "t": "?", "punct": true },
+        { "t": "Un", "g": "a / one", "card": {"fr": "un café", "en": "a coffee"} },
+        { "t": "café", "g": "coffee", "card": {"fr": "un café", "en": "a coffee"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— A crème brûlée, please. And the bill.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Une", "g": "a" },
+        { "t": "crème", "g": "cream" },
+        { "t": "brûlée", "g": "burnt" },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "l'addition", "g": "the bill", "card": {"fr": "l'addition", "en": "the bill"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, madam. That comes to thirty euros.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "madame", "g": "madam" },
+        { "t": ".", "punct": true },
+        { "t": "Ça", "g": "that", "card": {"fr": "ça fait", "en": "that comes to"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "ça fait", "en": "that comes to"} },
+        { "t": "trente", "g": "thirty" },
+        { "t": "euros", "g": "euros" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is service included?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le service est compris ?", "en": "is service included?"} },
+        { "t": "service", "g": "service", "card": {"fr": "le service est compris ?", "en": "is service included?"} },
+        { "t": "est", "g": "is", "card": {"fr": "le service est compris ?", "en": "is service included?"} },
+        { "t": "compris", "g": "included", "card": {"fr": "le service est compris ?", "en": "is service included?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, service is included. Thank you and have a good evening!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "le", "g": "the" },
+        { "t": "service", "g": "service" },
+        { "t": "est", "g": "is" },
+        { "t": "compris", "g": "included" },
+        { "t": ".", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": "et", "g": "and" },
+        { "t": "bonne", "g": "good", "card": {"fr": "bonne soirée", "en": "have a good evening"} },
+        { "t": "soirée", "g": "evening", "card": {"fr": "bonne soirée", "en": "have a good evening"} },
+        { "t": "!", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "bonsoir",
+      "en": "good evening",
+      "example": "Bonsoir, madame."
+    },
+    {
+      "fr": "une table pour deux",
+      "en": "a table for two",
+      "example": "Bonsoir, une table pour deux\u00a0?"
+    },
+    {
+      "fr": "la carte",
+      "en": "the menu",
+      "example": "La carte, s'il vous plaît."
+    },
+    {
+      "fr": "sans",
+      "en": "without",
+      "example": "Un café sans sucre."
+    },
+    {
+      "fr": "je suis allergique",
+      "en": "I'm allergic",
+      "example": "Je suis allergique aux noix."
+    },
+    {
+      "fr": "d'accord",
+      "en": "OK",
+      "example": "D'accord, merci."
+    },
+    {
+      "fr": "une carafe d'eau",
+      "en": "a jug of tap water",
+      "example": "Et une carafe d'eau, merci."
+    },
+    {
+      "fr": "l'addition",
+      "en": "the bill",
+      "example": "Je voudrais l'addition."
+    }
+  ]
+}

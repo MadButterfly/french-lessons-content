@@ -1,0 +1,386 @@
+{
+  "id": "07-transport",
+  "order": 7,
+  "type": "text",
+  "title": "Métro et train",
+  "topic": "Tickets and platforms",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "06-rue",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Hello! A ticket to Lyon, please.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonjour", "g": "hello" },
+        { "t": "!", "punct": true },
+        { "t": "Un", "g": "a / one", "card": {"fr": "un billet", "en": "a ticket"} },
+        { "t": "billet", "g": "ticket", "card": {"fr": "un billet", "en": "a ticket"} },
+        { "t": "pour", "g": "for / to" },
+        { "t": "Lyon", "g": "Lyon (a city)" },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— For today?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Pour", "g": "for / to" },
+        { "t": "aujourd'hui", "g": "today" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, for this morning.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "pour", "g": "for / to" },
+        { "t": "ce", "g": "this", "card": {"fr": "ce matin", "en": "this morning"} },
+        { "t": "matin", "g": "morning", "card": {"fr": "ce matin", "en": "this morning"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Single or return?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Aller", "g": "going", "card": {"fr": "aller simple", "en": "single"} },
+        { "t": "simple", "g": "single", "card": {"fr": "aller simple", "en": "single"} },
+        { "t": "ou", "g": "or" },
+        { "t": "aller-retour", "g": "return", "card": {"fr": "aller-retour", "en": "return"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Return, please. Coming back on Friday.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Aller-retour", "g": "return", "card": {"fr": "aller-retour", "en": "return"} },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true },
+        { "t": "Retour", "g": "return" },
+        { "t": "vendredi", "g": "Friday" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— First or second class?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "En", "g": "in" },
+        { "t": "première", "g": "first" },
+        { "t": "ou", "g": "or" },
+        { "t": "en", "g": "in" },
+        { "t": "seconde", "g": "second", "card": {"fr": "seconde classe", "en": "second class"} },
+        { "t": "classe", "g": "class", "card": {"fr": "seconde classe", "en": "second class"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Second. What time does the train leave?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "En", "g": "in" },
+        { "t": "seconde", "g": "second" },
+        { "t": ".", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le train part", "en": "the train leaves"} },
+        { "t": "train", "g": "train", "card": {"fr": "le train part", "en": "the train leaves"} },
+        { "t": "part", "g": "leaves", "card": {"fr": "le train part", "en": "the train leaves"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "à quelle heure ?", "en": "at what time?"} },
+        { "t": "quelle", "g": "what", "card": {"fr": "à quelle heure ?", "en": "at what time?"} },
+        { "t": "heure", "g": "hour / time", "card": {"fr": "à quelle heure ?", "en": "at what time?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— At ten o'clock. It arrives in Lyon at noon.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "À", "g": "to / at" },
+        { "t": "dix", "g": "ten" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": ".", "punct": true },
+        { "t": "Il", "g": "it / he" },
+        { "t": "arrive", "g": "arrives" },
+        { "t": "à", "g": "to / at" },
+        { "t": "Lyon", "g": "Lyon (a city)" },
+        { "t": "à", "g": "to / at" },
+        { "t": "midi", "g": "noon" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is it direct?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "C'est", "g": "it is", "card": {"fr": "c'est direct ?", "en": "is it direct?"} },
+        { "t": "direct", "g": "direct", "card": {"fr": "c'est direct ?", "en": "is it direct?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, it's direct. That comes to fifty euros.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "direct", "g": "direct" },
+        { "t": ".", "punct": true },
+        { "t": "Ça", "g": "that", "card": {"fr": "ça fait", "en": "that comes to"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "ça fait", "en": "that comes to"} },
+        { "t": "cinquante", "g": "fifty" },
+        { "t": "euros", "g": "euros" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Here you are. Which platform is it?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": ".", "punct": true },
+        { "t": "C'est", "g": "it is" },
+        { "t": "quel", "g": "which" },
+        { "t": "quai", "g": "platform" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— The platform is shown twenty minutes before departure.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le quai", "en": "the platform"} },
+        { "t": "quai", "g": "platform", "card": {"fr": "le quai", "en": "the platform"} },
+        { "t": "est", "g": "is" },
+        { "t": "affiché", "g": "displayed" },
+        { "t": "vingt", "g": "twenty" },
+        { "t": "minutes", "g": "minutes" },
+        { "t": "avant", "g": "before" },
+        { "t": "le", "g": "the" },
+        { "t": "départ", "g": "departure" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Do I need to stamp the ticket?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je dois composter le billet ?", "en": "do I need to stamp the ticket?"} },
+        { "t": "dois", "g": "must", "card": {"fr": "je dois composter le billet ?", "en": "do I need to stamp the ticket?"} },
+        { "t": "composter", "g": "stamp (a ticket)", "card": {"fr": "je dois composter le billet ?", "en": "do I need to stamp the ticket?"} },
+        { "t": "le", "g": "the", "card": {"fr": "je dois composter le billet ?", "en": "do I need to stamp the ticket?"} },
+        { "t": "billet", "g": "ticket", "card": {"fr": "je dois composter le billet ?", "en": "do I need to stamp the ticket?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, it's an e-ticket. Keep it on your phone.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "un", "g": "a / one", "card": {"fr": "un billet électronique", "en": "an e-ticket"} },
+        { "t": "billet", "g": "ticket", "card": {"fr": "un billet électronique", "en": "an e-ticket"} },
+        { "t": "électronique", "g": "electronic", "card": {"fr": "un billet électronique", "en": "an e-ticket"} },
+        { "t": ".", "punct": true },
+        { "t": "Gardez-le", "g": "keep it" },
+        { "t": "sur", "g": "on" },
+        { "t": "votre", "g": "your" },
+        { "t": "téléphone", "g": "phone" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. And for Montmartre, by metro, which line is it?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "pour", "g": "for / to" },
+        { "t": "Montmartre", "g": "Montmartre" },
+        { "t": ",", "punct": true },
+        { "t": "en", "g": "in" },
+        { "t": "métro", "g": "metro" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "quelle", "g": "what", "card": {"fr": "quelle ligne ?", "en": "which line?"} },
+        { "t": "ligne", "g": "line", "card": {"fr": "quelle ligne ?", "en": "which line?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Take line fourteen, then change at Saint-Lazare for line twelve.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Prenez", "g": "take" },
+        { "t": "la", "g": "the", "card": {"fr": "la ligne quatorze", "en": "line fourteen"} },
+        { "t": "ligne", "g": "line", "card": {"fr": "la ligne quatorze", "en": "line fourteen"} },
+        { "t": "quatorze", "g": "fourteen", "card": {"fr": "la ligne quatorze", "en": "line fourteen"} },
+        { "t": ",", "punct": true },
+        { "t": "puis", "g": "then" },
+        { "t": "changez", "g": "change", "card": {"fr": "changez à", "en": "change at"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "changez à", "en": "change at"} },
+        { "t": "Saint-Lazare", "g": "Saint-Lazare (a station)" },
+        { "t": "pour", "g": "for / to" },
+        { "t": "la", "g": "the", "card": {"fr": "la ligne douze", "en": "line twelve"} },
+        { "t": "ligne", "g": "line", "card": {"fr": "la ligne douze", "en": "line twelve"} },
+        { "t": "douze", "g": "twelve", "card": {"fr": "la ligne douze", "en": "line twelve"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is the metro over there?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le métro", "en": "the metro"} },
+        { "t": "métro", "g": "metro", "card": {"fr": "le métro", "en": "the metro"} },
+        { "t": "est", "g": "is" },
+        { "t": "là-bas", "g": "over there", "card": {"fr": "là-bas ?", "en": "over there?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, follow the signs, on the right.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "suivez", "g": "follow", "card": {"fr": "suivez les panneaux", "en": "follow the signs"} },
+        { "t": "les", "g": "the", "card": {"fr": "suivez les panneaux", "en": "follow the signs"} },
+        { "t": "panneaux", "g": "signs", "card": {"fr": "suivez les panneaux", "en": "follow the signs"} },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at", "card": {"fr": "à droite", "en": "on the right"} },
+        { "t": "droite", "g": "right", "card": {"fr": "à droite", "en": "on the right"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Excuse me, the machine isn't working. Can I buy a ticket here?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Excusez-moi", "g": "excuse me", "card": {"fr": "excusez-moi", "en": "excuse me"} },
+        { "t": ",", "punct": true },
+        { "t": "la", "g": "the" },
+        { "t": "machine", "g": "machine" },
+        { "t": "ne", "g": "not (ne … pas)", "card": {"fr": "ne marche pas", "en": "doesn't work"} },
+        { "t": "marche", "g": "works", "card": {"fr": "ne marche pas", "en": "doesn't work"} },
+        { "t": "pas", "g": "not (ne … pas)", "card": {"fr": "ne marche pas", "en": "doesn't work"} },
+        { "t": ".", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je peux acheter un ticket ici ?", "en": "can I buy a ticket here?"} },
+        { "t": "peux", "g": "can", "card": {"fr": "je peux acheter un ticket ici ?", "en": "can I buy a ticket here?"} },
+        { "t": "acheter", "g": "buy", "card": {"fr": "je peux acheter un ticket ici ?", "en": "can I buy a ticket here?"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "je peux acheter un ticket ici ?", "en": "can I buy a ticket here?"} },
+        { "t": "ticket", "g": "receipt / ticket", "card": {"fr": "je peux acheter un ticket ici ?", "en": "can I buy a ticket here?"} },
+        { "t": "ici", "g": "here", "card": {"fr": "je peux acheter un ticket ici ?", "en": "can I buy a ticket here?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes. A ticket is two euros fifty.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ".", "punct": true },
+        { "t": "Un", "g": "a / one" },
+        { "t": "ticket", "g": "receipt / ticket" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "deux", "g": "two" },
+        { "t": "euros", "g": "euros" },
+        { "t": "cinquante", "g": "fifty" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— What time does the metro close?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le métro ferme à quelle heure ?", "en": "what time does the metro close?"} },
+        { "t": "métro", "g": "metro", "card": {"fr": "le métro ferme à quelle heure ?", "en": "what time does the metro close?"} },
+        { "t": "ferme", "g": "closes", "card": {"fr": "le métro ferme à quelle heure ?", "en": "what time does the metro close?"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "le métro ferme à quelle heure ?", "en": "what time does the metro close?"} },
+        { "t": "quelle", "g": "what", "card": {"fr": "le métro ferme à quelle heure ?", "en": "what time does the metro close?"} },
+        { "t": "heure", "g": "hour / time", "card": {"fr": "le métro ferme à quelle heure ?", "en": "what time does the metro close?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Around one in the morning. Watch out for pickpockets!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vers", "g": "around" },
+        { "t": "une", "g": "a" },
+        { "t": "heure", "g": "hour / time" },
+        { "t": "du", "g": "some", "card": {"fr": "du matin", "en": "in the morning"} },
+        { "t": "matin", "g": "morning", "card": {"fr": "du matin", "en": "in the morning"} },
+        { "t": ".", "punct": true },
+        { "t": "Attention", "g": "watch out", "card": {"fr": "attention aux pickpockets", "en": "watch out for pickpockets"} },
+        { "t": "aux", "g": "to the", "card": {"fr": "attention aux pickpockets", "en": "watch out for pickpockets"} },
+        { "t": "pickpockets", "g": "pickpockets", "card": {"fr": "attention aux pickpockets", "en": "watch out for pickpockets"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you, have a good day!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ",", "punct": true },
+        { "t": "bonne", "g": "good", "card": {"fr": "bonne journée", "en": "have a good day"} },
+        { "t": "journée", "g": "day", "card": {"fr": "bonne journée", "en": "have a good day"} },
+        { "t": "!", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "un billet",
+      "en": "a ticket",
+      "example": "Un billet, s'il vous plaît."
+    },
+    {
+      "fr": "aller simple",
+      "en": "single (one way)",
+      "example": "Un aller simple pour Paris."
+    },
+    {
+      "fr": "aller-retour",
+      "en": "return (there and back)",
+      "example": "Un aller-retour pour Lyon."
+    },
+    {
+      "fr": "le train part",
+      "en": "the train leaves",
+      "example": "Le train part à dix heures."
+    },
+    {
+      "fr": "le quai",
+      "en": "the platform (boards say « voie »)",
+      "example": "Le quai est à gauche."
+    },
+    {
+      "fr": "quelle ligne ?",
+      "en": "which line?",
+      "example": "C'est quelle ligne pour le Louvre\u00a0?"
+    },
+    {
+      "fr": "le métro",
+      "en": "the metro",
+      "example": "Je prends le métro."
+    }
+  ]
+}

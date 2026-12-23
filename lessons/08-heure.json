@@ -1,0 +1,387 @@
+{
+  "id": "08-heure",
+  "order": 8,
+  "type": "text",
+  "title": "L'heure et les jours",
+  "topic": "Time, days, open and closed",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "07-transport",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Excuse me, is the museum open today?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Excusez-moi", "g": "excuse me", "card": {"fr": "excusez-moi", "en": "excuse me"} },
+        { "t": ",", "punct": true },
+        { "t": "le", "g": "the" },
+        { "t": "musée", "g": "museum" },
+        { "t": "est", "g": "is" },
+        { "t": "ouvert", "g": "open" },
+        { "t": "aujourd'hui", "g": "today" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, today is Tuesday. The museum is closed on Tuesdays.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "aujourd'hui", "g": "today" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "mardi", "g": "Tuesday" },
+        { "t": ".", "punct": true },
+        { "t": "Le", "g": "the" },
+        { "t": "musée", "g": "museum" },
+        { "t": "est", "g": "is" },
+        { "t": "fermé", "g": "closed" },
+        { "t": "le", "g": "the", "card": {"fr": "le mardi", "en": "on Tuesdays"} },
+        { "t": "mardi", "g": "Tuesday", "card": {"fr": "le mardi", "en": "on Tuesdays"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Oh no! And tomorrow?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oh", "g": "oh", "card": {"fr": "oh non", "en": "oh no"} },
+        { "t": "non", "g": "no", "card": {"fr": "oh non", "en": "oh no"} },
+        { "t": "!", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "demain", "g": "tomorrow" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Tomorrow, yes. It opens at nine and closes at six p.m.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Demain", "g": "tomorrow" },
+        { "t": ",", "punct": true },
+        { "t": "oui", "g": "yes" },
+        { "t": ".", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il ouvre", "en": "it opens"} },
+        { "t": "ouvre", "g": "opens", "card": {"fr": "il ouvre", "en": "it opens"} },
+        { "t": "à", "g": "to / at" },
+        { "t": "neuf", "g": "nine" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": "et", "g": "and" },
+        { "t": "il", "g": "it / he", "card": {"fr": "il ferme", "en": "it closes"} },
+        { "t": "ferme", "g": "closes", "card": {"fr": "il ferme", "en": "it closes"} },
+        { "t": "à", "g": "to / at" },
+        { "t": "dix-huit", "g": "eighteen" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And in the evening? Is it open late?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "le", "g": "the", "card": {"fr": "le soir", "en": "in the evening"} },
+        { "t": "soir", "g": "evening", "card": {"fr": "le soir", "en": "in the evening"} },
+        { "t": "?", "punct": true },
+        { "t": "Il", "g": "it / he" },
+        { "t": "est", "g": "is" },
+        { "t": "ouvert", "g": "open", "card": {"fr": "ouvert tard", "en": "open late"} },
+        { "t": "tard", "g": "late", "card": {"fr": "ouvert tard", "en": "open late"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— On Thursdays, yes, until ten p.m.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le jeudi", "en": "on Thursdays"} },
+        { "t": "jeudi", "g": "Thursday", "card": {"fr": "le jeudi", "en": "on Thursdays"} },
+        { "t": ",", "punct": true },
+        { "t": "oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "jusqu'à", "g": "until", "card": {"fr": "jusqu'à", "en": "until"} },
+        { "t": "vingt-deux", "g": "twenty-two" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Do I need to book?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il faut réserver ?", "en": "do I need to book?"} },
+        { "t": "faut", "g": "is needed", "card": {"fr": "il faut réserver ?", "en": "do I need to book?"} },
+        { "t": "réserver", "g": "book", "card": {"fr": "il faut réserver ?", "en": "do I need to book?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— It's better. There's often a long queue at the weekend.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "C'est", "g": "it is", "card": {"fr": "c'est mieux", "en": "it's better"} },
+        { "t": "mieux", "g": "better", "card": {"fr": "c'est mieux", "en": "it's better"} },
+        { "t": ".", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il y a souvent une longue queue", "en": "there's often a long queue"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a souvent une longue queue", "en": "there's often a long queue"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a souvent une longue queue", "en": "there's often a long queue"} },
+        { "t": "souvent", "g": "often", "card": {"fr": "il y a souvent une longue queue", "en": "there's often a long queue"} },
+        { "t": "une", "g": "a", "card": {"fr": "il y a souvent une longue queue", "en": "there's often a long queue"} },
+        { "t": "longue", "g": "long", "card": {"fr": "il y a souvent une longue queue", "en": "there's often a long queue"} },
+        { "t": "queue", "g": "queue", "card": {"fr": "il y a souvent une longue queue", "en": "there's often a long queue"} },
+        { "t": "le", "g": "the", "card": {"fr": "le week-end", "en": "at the weekend"} },
+        { "t": "week-end", "g": "weekend", "card": {"fr": "le week-end", "en": "at the weekend"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— OK. I'll book for tomorrow morning.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "D'accord", "g": "OK", "card": {"fr": "d'accord", "en": "OK"} },
+        { "t": ".", "punct": true },
+        { "t": "Je", "g": "I" },
+        { "t": "réserve", "g": "book" },
+        { "t": "pour", "g": "for / to" },
+        { "t": "demain", "g": "tomorrow", "card": {"fr": "demain matin", "en": "tomorrow morning"} },
+        { "t": "matin", "g": "morning", "card": {"fr": "demain matin", "en": "tomorrow morning"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Good idea. In the morning there are fewer people.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonne", "g": "good", "card": {"fr": "bonne idée", "en": "good idea"} },
+        { "t": "idée", "g": "idea", "card": {"fr": "bonne idée", "en": "good idea"} },
+        { "t": ".", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le matin", "en": "in the morning"} },
+        { "t": "matin", "g": "morning", "card": {"fr": "le matin", "en": "in the morning"} },
+        { "t": ",", "punct": true },
+        { "t": "il", "g": "it / he", "card": {"fr": "il y a moins de monde", "en": "there are fewer people"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a moins de monde", "en": "there are fewer people"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a moins de monde", "en": "there are fewer people"} },
+        { "t": "moins", "g": "less / minus", "card": {"fr": "il y a moins de monde", "en": "there are fewer people"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "il y a moins de monde", "en": "there are fewer people"} },
+        { "t": "monde", "g": "people", "card": {"fr": "il y a moins de monde", "en": "there are fewer people"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. What time is it?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Quelle", "g": "what", "card": {"fr": "quelle heure est-il ?", "en": "what time is it?"} },
+        { "t": "heure", "g": "hour / time", "card": {"fr": "quelle heure est-il ?", "en": "what time is it?"} },
+        { "t": "est-il", "g": "is it", "card": {"fr": "quelle heure est-il ?", "en": "what time is it?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— It's half past five.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il est", "en": "it is"} },
+        { "t": "est", "g": "is", "card": {"fr": "il est", "en": "it is"} },
+        { "t": "cinq", "g": "five" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": "et", "g": "and", "card": {"fr": "et demie", "en": "half past"} },
+        { "t": "demie", "g": "half", "card": {"fr": "et demie", "en": "half past"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Already! What time do the shops close?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Déjà", "g": "already" },
+        { "t": "!", "punct": true },
+        { "t": "Les", "g": "the", "card": {"fr": "les magasins ferment à quelle heure ?", "en": "what time do the shops close?"} },
+        { "t": "magasins", "g": "shops", "card": {"fr": "les magasins ferment à quelle heure ?", "en": "what time do the shops close?"} },
+        { "t": "ferment", "g": "close", "card": {"fr": "les magasins ferment à quelle heure ?", "en": "what time do the shops close?"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "les magasins ferment à quelle heure ?", "en": "what time do the shops close?"} },
+        { "t": "quelle", "g": "what", "card": {"fr": "les magasins ferment à quelle heure ?", "en": "what time do the shops close?"} },
+        { "t": "heure", "g": "hour / time", "card": {"fr": "les magasins ferment à quelle heure ?", "en": "what time do the shops close?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Usually at seven p.m. But on Sundays a lot of shops are closed.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "En", "g": "in", "card": {"fr": "en général", "en": "usually"} },
+        { "t": "général", "g": "general", "card": {"fr": "en général", "en": "usually"} },
+        { "t": "à", "g": "to / at" },
+        { "t": "dix-neuf", "g": "nineteen" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": ".", "punct": true },
+        { "t": "Mais", "g": "but" },
+        { "t": "le", "g": "the", "card": {"fr": "le dimanche", "en": "on Sundays"} },
+        { "t": "dimanche", "g": "Sunday", "card": {"fr": "le dimanche", "en": "on Sundays"} },
+        { "t": ",", "punct": true },
+        { "t": "beaucoup", "g": "very much" },
+        { "t": "de", "g": "of / from" },
+        { "t": "magasins", "g": "shops" },
+        { "t": "sont", "g": "are" },
+        { "t": "fermés", "g": "closed" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And the bakery?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "la", "g": "the" },
+        { "t": "boulangerie", "g": "bakery" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— It's open on Sunday morning, but closed on Mondays.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Elle", "g": "it / she" },
+        { "t": "est", "g": "is" },
+        { "t": "ouverte", "g": "open" },
+        { "t": "le", "g": "the", "card": {"fr": "le dimanche", "en": "on Sundays"} },
+        { "t": "dimanche", "g": "Sunday", "card": {"fr": "le dimanche", "en": "on Sundays"} },
+        { "t": "matin", "g": "morning" },
+        { "t": ",", "punct": true },
+        { "t": "mais", "g": "but" },
+        { "t": "fermée", "g": "closed" },
+        { "t": "le", "g": "the", "card": {"fr": "le lundi", "en": "on Mondays"} },
+        { "t": "lundi", "g": "Monday", "card": {"fr": "le lundi", "en": "on Mondays"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— That's complicated!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "C'est", "g": "it is", "card": {"fr": "c'est compliqué", "en": "it's complicated"} },
+        { "t": "compliqué", "g": "complicated", "card": {"fr": "c'est compliqué", "en": "it's complicated"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— That's France! How long are you staying?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "C'est", "g": "it is" },
+        { "t": "la", "g": "the" },
+        { "t": "France", "g": "France" },
+        { "t": "!", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous restez jusqu'à quand ?", "en": "how long are you staying?"} },
+        { "t": "restez", "g": "stay", "card": {"fr": "vous restez jusqu'à quand ?", "en": "how long are you staying?"} },
+        { "t": "jusqu'à", "g": "until", "card": {"fr": "vous restez jusqu'à quand ?", "en": "how long are you staying?"} },
+        { "t": "quand", "g": "when", "card": {"fr": "vous restez jusqu'à quand ?", "en": "how long are you staying?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Until Saturday. I leave at quarter past twelve.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Jusqu'à", "g": "until", "card": {"fr": "jusqu'à", "en": "until"} },
+        { "t": "samedi", "g": "Saturday" },
+        { "t": ".", "punct": true },
+        { "t": "Je", "g": "I" },
+        { "t": "pars", "g": "leave" },
+        { "t": "à", "g": "to / at" },
+        { "t": "midi", "g": "noon", "card": {"fr": "midi et quart", "en": "quarter past twelve"} },
+        { "t": "et", "g": "and", "card": {"fr": "midi et quart", "en": "quarter past twelve"} },
+        { "t": "quart", "g": "quarter", "card": {"fr": "midi et quart", "en": "quarter past twelve"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Then you have time. Enjoy your stay!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Alors", "g": "then" },
+        { "t": ",", "punct": true },
+        { "t": "vous", "g": "you", "card": {"fr": "vous avez le temps", "en": "you have time"} },
+        { "t": "avez", "g": "have", "card": {"fr": "vous avez le temps", "en": "you have time"} },
+        { "t": "le", "g": "the", "card": {"fr": "vous avez le temps", "en": "you have time"} },
+        { "t": "temps", "g": "time / weather", "card": {"fr": "vous avez le temps", "en": "you have time"} },
+        { "t": ".", "punct": true },
+        { "t": "Bon", "g": "good / right", "card": {"fr": "bon séjour", "en": "have a nice stay"} },
+        { "t": "séjour", "g": "stay", "card": {"fr": "bon séjour", "en": "have a nice stay"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. See you tomorrow, maybe, at the museum!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "À", "g": "to / at", "card": {"fr": "à demain", "en": "see you tomorrow"} },
+        { "t": "demain", "g": "tomorrow", "card": {"fr": "à demain", "en": "see you tomorrow"} },
+        { "t": ",", "punct": true },
+        { "t": "peut-être", "g": "maybe" },
+        { "t": ",", "punct": true },
+        { "t": "au", "g": "to the / at the" },
+        { "t": "musée", "g": "museum" },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— See you tomorrow!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "À", "g": "to / at", "card": {"fr": "à demain", "en": "see you tomorrow"} },
+        { "t": "demain", "g": "tomorrow", "card": {"fr": "à demain", "en": "see you tomorrow"} },
+        { "t": "!", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "aujourd'hui",
+      "en": "today",
+      "example": "Aujourd'hui, c'est lundi."
+    },
+    {
+      "fr": "demain",
+      "en": "tomorrow",
+      "example": "Je pars demain."
+    },
+    {
+      "fr": "ouvert",
+      "en": "open",
+      "example": "Le café est ouvert."
+    },
+    {
+      "fr": "fermé",
+      "en": "closed",
+      "example": "Le magasin est fermé."
+    },
+    {
+      "fr": "mardi",
+      "en": "Tuesday",
+      "example": "On est mardi."
+    },
+    {
+      "fr": "quelle heure est-il ?",
+      "en": "what time is it?",
+      "example": "Pardon, quelle heure est-il\u00a0?"
+    },
+    {
+      "fr": "et demie",
+      "en": "half past",
+      "example": "Il est dix heures et demie."
+    },
+    {
+      "fr": "à demain",
+      "en": "see you tomorrow",
+      "example": "Merci, à demain\u00a0!"
+    }
+  ]
+}

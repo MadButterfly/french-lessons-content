@@ -1,0 +1,398 @@
+{
+  "id": "12-secours",
+  "order": 12,
+  "type": "text",
+  "title": "Au secours\u00a0!",
+  "topic": "Pharmacy, lost things and help",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "11-presentation",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Excuse me, where is the pharmacy?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Excusez-moi", "g": "excuse me", "card": {"fr": "excusez-moi", "en": "excuse me"} },
+        { "t": ",", "punct": true },
+        { "t": "où", "g": "where", "card": {"fr": "où est", "en": "where is"} },
+        { "t": "est", "g": "is", "card": {"fr": "où est", "en": "where is"} },
+        { "t": "la", "g": "the", "card": {"fr": "la pharmacie", "en": "the pharmacy"} },
+        { "t": "pharmacie", "g": "pharmacy", "card": {"fr": "la pharmacie", "en": "the pharmacy"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Over there, on the left. There's a green cross.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Là-bas", "g": "over there", "card": {"fr": "là-bas", "en": "over there"} },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at", "card": {"fr": "à gauche", "en": "on the left"} },
+        { "t": "gauche", "g": "left", "card": {"fr": "à gauche", "en": "on the left"} },
+        { "t": ".", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a", "en": "there is"} },
+        { "t": "une", "g": "a" },
+        { "t": "croix", "g": "cross" },
+        { "t": "verte", "g": "green" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Hello. I have a headache and a sore throat.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonjour", "g": "hello" },
+        { "t": ".", "punct": true },
+        { "t": "J'ai", "g": "I have", "card": {"fr": "j'ai mal à la tête", "en": "I have a headache"} },
+        { "t": "mal", "g": "pain (avoir mal: to hurt)", "card": {"fr": "j'ai mal à la tête", "en": "I have a headache"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "j'ai mal à la tête", "en": "I have a headache"} },
+        { "t": "la", "g": "the", "card": {"fr": "j'ai mal à la tête", "en": "I have a headache"} },
+        { "t": "tête", "g": "head", "card": {"fr": "j'ai mal à la tête", "en": "I have a headache"} },
+        { "t": "et", "g": "and" },
+        { "t": "à", "g": "to / at" },
+        { "t": "la", "g": "the", "card": {"fr": "la gorge", "en": "the throat"} },
+        { "t": "gorge", "g": "throat", "card": {"fr": "la gorge", "en": "the throat"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Since when?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Depuis", "g": "since", "card": {"fr": "depuis quand ?", "en": "since when?"} },
+        { "t": "quand", "g": "when", "card": {"fr": "depuis quand ?", "en": "since when?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Since yesterday. And I have a slight temperature.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Depuis", "g": "since" },
+        { "t": "hier", "g": "yesterday" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "j'ai", "g": "I have", "card": {"fr": "j'ai un peu de fièvre", "en": "I have a slight temperature"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "j'ai un peu de fièvre", "en": "I have a slight temperature"} },
+        { "t": "peu", "g": "little", "card": {"fr": "j'ai un peu de fièvre", "en": "I have a slight temperature"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "j'ai un peu de fièvre", "en": "I have a slight temperature"} },
+        { "t": "fièvre", "g": "fever", "card": {"fr": "j'ai un peu de fièvre", "en": "I have a slight temperature"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Are you allergic to any medicine?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous êtes allergique", "en": "are you allergic"} },
+        { "t": "êtes", "g": "are", "card": {"fr": "vous êtes allergique", "en": "are you allergic"} },
+        { "t": "allergique", "g": "allergic", "card": {"fr": "vous êtes allergique", "en": "are you allergic"} },
+        { "t": "à", "g": "to / at" },
+        { "t": "un", "g": "a / one" },
+        { "t": "médicament", "g": "medicine" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, I'm not allergic.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "je", "g": "I", "card": {"fr": "je ne suis pas allergique", "en": "I'm not allergic"} },
+        { "t": "ne", "g": "not (ne … pas)", "card": {"fr": "je ne suis pas allergique", "en": "I'm not allergic"} },
+        { "t": "suis", "g": "am", "card": {"fr": "je ne suis pas allergique", "en": "I'm not allergic"} },
+        { "t": "pas", "g": "not (ne … pas)", "card": {"fr": "je ne suis pas allergique", "en": "I'm not allergic"} },
+        { "t": "allergique", "g": "allergic", "card": {"fr": "je ne suis pas allergique", "en": "I'm not allergic"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Here you are: one tablet, three times a day, with meals.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": ":", "punct": true },
+        { "t": "un", "g": "a / one" },
+        { "t": "comprimé", "g": "tablet" },
+        { "t": ",", "punct": true },
+        { "t": "trois", "g": "three", "card": {"fr": "trois fois par jour", "en": "three times a day"} },
+        { "t": "fois", "g": "times", "card": {"fr": "trois fois par jour", "en": "three times a day"} },
+        { "t": "par", "g": "per", "card": {"fr": "trois fois par jour", "en": "three times a day"} },
+        { "t": "jour", "g": "day", "card": {"fr": "trois fois par jour", "en": "three times a day"} },
+        { "t": ",", "punct": true },
+        { "t": "pendant", "g": "during / for" },
+        { "t": "les", "g": "the" },
+        { "t": "repas", "g": "meals" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And for the throat?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "pour", "g": "for / to" },
+        { "t": "la", "g": "the", "card": {"fr": "la gorge", "en": "the throat"} },
+        { "t": "gorge", "g": "throat", "card": {"fr": "la gorge", "en": "the throat"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Lozenges. If you don't feel better, go to the doctor.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Des", "g": "some" },
+        { "t": "pastilles", "g": "lozenges" },
+        { "t": ".", "punct": true },
+        { "t": "Si", "g": "if", "card": {"fr": "si ça ne va pas mieux", "en": "if you don't feel better"} },
+        { "t": "ça", "g": "that", "card": {"fr": "si ça ne va pas mieux", "en": "if you don't feel better"} },
+        { "t": "ne", "g": "not (ne … pas)", "card": {"fr": "si ça ne va pas mieux", "en": "if you don't feel better"} },
+        { "t": "va", "g": "goes", "card": {"fr": "si ça ne va pas mieux", "en": "if you don't feel better"} },
+        { "t": "pas", "g": "not (ne … pas)", "card": {"fr": "si ça ne va pas mieux", "en": "if you don't feel better"} },
+        { "t": "mieux", "g": "better", "card": {"fr": "si ça ne va pas mieux", "en": "if you don't feel better"} },
+        { "t": ",", "punct": true },
+        { "t": "allez", "g": "go", "card": {"fr": "allez chez le médecin", "en": "go to the doctor"} },
+        { "t": "chez", "g": "at (someone's)", "card": {"fr": "allez chez le médecin", "en": "go to the doctor"} },
+        { "t": "le", "g": "the", "card": {"fr": "allez chez le médecin", "en": "go to the doctor"} },
+        { "t": "médecin", "g": "doctor", "card": {"fr": "allez chez le médecin", "en": "go to the doctor"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. How much is it?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Ça", "g": "that", "card": {"fr": "ça fait combien ?", "en": "how much is it?"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "ça fait combien ?", "en": "how much is it?"} },
+        { "t": "combien", "g": "how much", "card": {"fr": "ça fait combien ?", "en": "how much is it?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Eight euros twenty.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Huit", "g": "eight" },
+        { "t": "euros", "g": "euros" },
+        { "t": "vingt", "g": "twenty" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. Oh no! I've lost my passport!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Oh", "g": "oh", "card": {"fr": "oh non", "en": "oh no"} },
+        { "t": "non", "g": "no", "card": {"fr": "oh non", "en": "oh no"} },
+        { "t": "!", "punct": true },
+        { "t": "J'ai", "g": "I have", "card": {"fr": "j'ai perdu", "en": "I've lost"} },
+        { "t": "perdu", "g": "lost", "card": {"fr": "j'ai perdu", "en": "I've lost"} },
+        { "t": "mon", "g": "my" },
+        { "t": "passeport", "g": "passport" },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Are you sure? Look in your bag.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you" },
+        { "t": "êtes", "g": "are" },
+        { "t": "sûre", "g": "sure" },
+        { "t": "?", "punct": true },
+        { "t": "Regardez", "g": "look" },
+        { "t": "dans", "g": "in" },
+        { "t": "votre", "g": "your" },
+        { "t": "sac", "g": "bag" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, it's not there. What do I do?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "il", "g": "it / he", "card": {"fr": "il n'est pas là", "en": "it's not there"} },
+        { "t": "n'est", "g": "is not", "card": {"fr": "il n'est pas là", "en": "it's not there"} },
+        { "t": "pas", "g": "not (ne … pas)", "card": {"fr": "il n'est pas là", "en": "it's not there"} },
+        { "t": "là", "g": "there", "card": {"fr": "il n'est pas là", "en": "it's not there"} },
+        { "t": ".", "punct": true },
+        { "t": "Qu'est-ce", "g": "what", "card": {"fr": "qu'est-ce que je fais ?", "en": "what do I do?"} },
+        { "t": "que", "g": "that", "card": {"fr": "qu'est-ce que je fais ?", "en": "what do I do?"} },
+        { "t": "je", "g": "I", "card": {"fr": "qu'est-ce que je fais ?", "en": "what do I do?"} },
+        { "t": "fais", "g": "do", "card": {"fr": "qu'est-ce que je fais ?", "en": "what do I do?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Go to the police, it's very near. And call your embassy.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Allez", "g": "go" },
+        { "t": "à", "g": "to / at" },
+        { "t": "la", "g": "the", "card": {"fr": "la police", "en": "the police"} },
+        { "t": "police", "g": "police", "card": {"fr": "la police", "en": "the police"} },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is", "card": {"fr": "c'est tout près", "en": "it's very near"} },
+        { "t": "tout", "g": "very", "card": {"fr": "c'est tout près", "en": "it's very near"} },
+        { "t": "près", "g": "near", "card": {"fr": "c'est tout près", "en": "it's very near"} },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "appelez", "g": "call" },
+        { "t": "votre", "g": "your" },
+        { "t": "ambassade", "g": "embassy" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Hello. I've lost my passport. Or maybe it was stolen.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonjour", "g": "hello" },
+        { "t": ".", "punct": true },
+        { "t": "J'ai", "g": "I have", "card": {"fr": "j'ai perdu", "en": "I've lost"} },
+        { "t": "perdu", "g": "lost", "card": {"fr": "j'ai perdu", "en": "I've lost"} },
+        { "t": "mon", "g": "my" },
+        { "t": "passeport", "g": "passport" },
+        { "t": ".", "punct": true },
+        { "t": "Ou", "g": "or" },
+        { "t": "peut-être", "g": "maybe" },
+        { "t": "qu'on", "g": "that someone", "card": {"fr": "qu'on me l'a volé", "en": "it was stolen"} },
+        { "t": "me", "g": "me", "card": {"fr": "qu'on me l'a volé", "en": "it was stolen"} },
+        { "t": "l'a", "g": "it has", "card": {"fr": "qu'on me l'a volé", "en": "it was stolen"} },
+        { "t": "volé", "g": "stolen", "card": {"fr": "qu'on me l'a volé", "en": "it was stolen"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Where and when?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Où", "g": "where" },
+        { "t": "et", "g": "and" },
+        { "t": "quand", "g": "when" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— This morning, on the metro, line one.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Ce", "g": "this", "card": {"fr": "ce matin", "en": "this morning"} },
+        { "t": "matin", "g": "morning", "card": {"fr": "ce matin", "en": "this morning"} },
+        { "t": ",", "punct": true },
+        { "t": "dans", "g": "in" },
+        { "t": "le", "g": "the" },
+        { "t": "métro", "g": "metro" },
+        { "t": ",", "punct": true },
+        { "t": "ligne", "g": "line" },
+        { "t": "un", "g": "a / one" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Fill in this form, please.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Remplissez", "g": "fill in", "card": {"fr": "remplissez ce formulaire", "en": "fill in this form"} },
+        { "t": "ce", "g": "this", "card": {"fr": "remplissez ce formulaire", "en": "fill in this form"} },
+        { "t": "formulaire", "g": "form", "card": {"fr": "remplissez ce formulaire", "en": "fill in this form"} },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And in an emergency, which number do I call?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "en", "g": "in", "card": {"fr": "en cas d'urgence", "en": "in an emergency"} },
+        { "t": "cas", "g": "case", "card": {"fr": "en cas d'urgence", "en": "in an emergency"} },
+        { "t": "d'urgence", "g": "of emergency", "card": {"fr": "en cas d'urgence", "en": "in an emergency"} },
+        { "t": ",", "punct": true },
+        { "t": "j'appelle", "g": "I call" },
+        { "t": "quel", "g": "which" },
+        { "t": "numéro", "g": "number" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Call 112, or shout: help!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Appelez", "g": "call" },
+        { "t": "le", "g": "the" },
+        { "t": "112", "g": "112 (the emergency number)" },
+        { "t": ",", "punct": true },
+        { "t": "ou", "g": "or" },
+        { "t": "criez", "g": "shout" },
+        { "t": ":", "punct": true },
+        { "t": "au", "g": "to the / at the", "card": {"fr": "au secours", "en": "help"} },
+        { "t": "secours", "g": "help", "card": {"fr": "au secours", "en": "help"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you very much for your help.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you", "card": {"fr": "merci beaucoup pour votre aide", "en": "thank you very much for your help"} },
+        { "t": "beaucoup", "g": "very much", "card": {"fr": "merci beaucoup pour votre aide", "en": "thank you very much for your help"} },
+        { "t": "pour", "g": "for / to", "card": {"fr": "merci beaucoup pour votre aide", "en": "thank you very much for your help"} },
+        { "t": "votre", "g": "your", "card": {"fr": "merci beaucoup pour votre aide", "en": "thank you very much for your help"} },
+        { "t": "aide", "g": "help", "card": {"fr": "merci beaucoup pour votre aide", "en": "thank you very much for your help"} },
+        { "t": ".", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "la pharmacie",
+      "en": "the pharmacy",
+      "example": "La pharmacie est ouverte\u00a0?"
+    },
+    {
+      "fr": "j'ai mal à la tête",
+      "en": "I have a headache",
+      "example": "J'ai mal à la tête, je voudrais un comprimé."
+    },
+    {
+      "fr": "la gorge",
+      "en": "the throat",
+      "example": "J'ai mal à la gorge."
+    },
+    {
+      "fr": "j'ai perdu",
+      "en": "I've lost",
+      "example": "J'ai perdu mon sac."
+    },
+    {
+      "fr": "la police",
+      "en": "the police",
+      "example": "Appelez la police\u00a0!"
+    },
+    {
+      "fr": "en cas d'urgence",
+      "en": "in an emergency",
+      "example": "En cas d'urgence, appelez le 112."
+    },
+    {
+      "fr": "au secours",
+      "en": "help!",
+      "example": "Au secours\u00a0! Appelez la police\u00a0!"
+    }
+  ]
+}

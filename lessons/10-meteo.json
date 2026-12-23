@@ -1,0 +1,372 @@
+{
+  "id": "10-meteo",
+  "order": 10,
+  "type": "text",
+  "title": "Il fait froid\u00a0!",
+  "topic": "March weather",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "09-magasin",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Brr! It's cold today!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Brr", "g": "brr (I'm cold!)" },
+        { "t": "!", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il fait froid", "en": "it's cold"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "il fait froid", "en": "it's cold"} },
+        { "t": "froid", "g": "cold", "card": {"fr": "il fait froid", "en": "it's cold"} },
+        { "t": "aujourd'hui", "g": "today" },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, and it's raining. Do you have an umbrella?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "et", "g": "and" },
+        { "t": "il", "g": "it / he", "card": {"fr": "il pleut", "en": "it's raining"} },
+        { "t": "pleut", "g": "rains", "card": {"fr": "il pleut", "en": "it's raining"} },
+        { "t": ".", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous avez", "en": "do you have"} },
+        { "t": "avez", "g": "have", "card": {"fr": "vous avez", "en": "do you have"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "un parapluie", "en": "an umbrella"} },
+        { "t": "parapluie", "g": "umbrella", "card": {"fr": "un parapluie", "en": "an umbrella"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No. And it's windy!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "il", "g": "it / he", "card": {"fr": "il y a du vent", "en": "it's windy"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a du vent", "en": "it's windy"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a du vent", "en": "it's windy"} },
+        { "t": "du", "g": "some", "card": {"fr": "il y a du vent", "en": "it's windy"} },
+        { "t": "vent", "g": "wind", "card": {"fr": "il y a du vent", "en": "it's windy"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— What's the temperature? Ten degrees?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il fait combien ?", "en": "what's the temperature?"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "il fait combien ?", "en": "what's the temperature?"} },
+        { "t": "combien", "g": "how much", "card": {"fr": "il fait combien ?", "en": "what's the temperature?"} },
+        { "t": "?", "punct": true },
+        { "t": "Dix", "g": "ten" },
+        { "t": "degrés", "g": "degrees" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, only five degrees.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "cinq", "g": "five" },
+        { "t": "degrés", "g": "degrees", "card": {"fr": "degrés", "en": "degrees"} },
+        { "t": "seulement", "g": "only" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is it often cold in Paris in March?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "En", "g": "in" },
+        { "t": "mars", "g": "March" },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at" },
+        { "t": "Paris", "g": "Paris" },
+        { "t": ",", "punct": true },
+        { "t": "il", "g": "it / he", "card": {"fr": "il fait souvent froid ?", "en": "is it often cold?"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "il fait souvent froid ?", "en": "is it often cold?"} },
+        { "t": "souvent", "g": "often", "card": {"fr": "il fait souvent froid ?", "en": "is it often cold?"} },
+        { "t": "froid", "g": "cold", "card": {"fr": "il fait souvent froid ?", "en": "is it often cold?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— It depends. Sometimes it's nice and sunny.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Ça", "g": "that", "card": {"fr": "ça dépend", "en": "it depends"} },
+        { "t": "dépend", "g": "depends", "card": {"fr": "ça dépend", "en": "it depends"} },
+        { "t": ".", "punct": true },
+        { "t": "Parfois", "g": "sometimes" },
+        { "t": "il", "g": "it / he", "card": {"fr": "il fait beau", "en": "it's nice weather"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "il fait beau", "en": "it's nice weather"} },
+        { "t": "beau", "g": "nice", "card": {"fr": "il fait beau", "en": "it's nice weather"} },
+        { "t": "et", "g": "and" },
+        { "t": "il", "g": "it / he", "card": {"fr": "il y a du soleil", "en": "it's sunny"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a du soleil", "en": "it's sunny"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a du soleil", "en": "it's sunny"} },
+        { "t": "du", "g": "some", "card": {"fr": "il y a du soleil", "en": "it's sunny"} },
+        { "t": "soleil", "g": "sun", "card": {"fr": "il y a du soleil", "en": "it's sunny"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And tomorrow, what will the weather be like?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "demain", "g": "tomorrow" },
+        { "t": ",", "punct": true },
+        { "t": "quel", "g": "which", "card": {"fr": "quel temps va-t-il faire ?", "en": "what will the weather be like?"} },
+        { "t": "temps", "g": "time / weather", "card": {"fr": "quel temps va-t-il faire ?", "en": "what will the weather be like?"} },
+        { "t": "va-t-il", "g": "will it", "card": {"fr": "quel temps va-t-il faire ?", "en": "what will the weather be like?"} },
+        { "t": "faire", "g": "do / make", "card": {"fr": "quel temps va-t-il faire ?", "en": "what will the weather be like?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— The forecast says it'll be nice. Fifteen degrees!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "La", "g": "the", "card": {"fr": "la météo", "en": "the weather forecast"} },
+        { "t": "météo", "g": "weather forecast", "card": {"fr": "la météo", "en": "the weather forecast"} },
+        { "t": "dit", "g": "says" },
+        { "t": "qu'il", "g": "that it" },
+        { "t": "va", "g": "goes" },
+        { "t": "faire", "g": "do / make" },
+        { "t": "beau", "g": "nice" },
+        { "t": ".", "punct": true },
+        { "t": "Quinze", "g": "fifteen" },
+        { "t": "degrés", "g": "degrees" },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Great! I'll go to the park, then.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Super", "g": "great" },
+        { "t": "!", "punct": true },
+        { "t": "Alors", "g": "then" },
+        { "t": ",", "punct": true },
+        { "t": "je", "g": "I" },
+        { "t": "vais", "g": "go" },
+        { "t": "au", "g": "to the / at the" },
+        { "t": "parc", "g": "park" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Good idea. But take a jacket, it's chilly in the evening.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonne", "g": "good", "card": {"fr": "bonne idée", "en": "good idea"} },
+        { "t": "idée", "g": "idea", "card": {"fr": "bonne idée", "en": "good idea"} },
+        { "t": ".", "punct": true },
+        { "t": "Mais", "g": "but" },
+        { "t": "prenez", "g": "take" },
+        { "t": "une", "g": "a" },
+        { "t": "veste", "g": "jacket" },
+        { "t": ",", "punct": true },
+        { "t": "le", "g": "the" },
+        { "t": "soir", "g": "evening" },
+        { "t": "il", "g": "it / he", "card": {"fr": "il fait frais", "en": "it's chilly"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "il fait frais", "en": "it's chilly"} },
+        { "t": "frais", "g": "chilly", "card": {"fr": "il fait frais", "en": "it's chilly"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Where can I buy an umbrella?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Où", "g": "where", "card": {"fr": "où est-ce que je peux acheter", "en": "where can I buy"} },
+        { "t": "est-ce", "g": "is it", "card": {"fr": "où est-ce que je peux acheter", "en": "where can I buy"} },
+        { "t": "que", "g": "that", "card": {"fr": "où est-ce que je peux acheter", "en": "where can I buy"} },
+        { "t": "je", "g": "I", "card": {"fr": "où est-ce que je peux acheter", "en": "where can I buy"} },
+        { "t": "peux", "g": "can", "card": {"fr": "où est-ce que je peux acheter", "en": "where can I buy"} },
+        { "t": "acheter", "g": "buy", "card": {"fr": "où est-ce que je peux acheter", "en": "where can I buy"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "un parapluie", "en": "an umbrella"} },
+        { "t": "parapluie", "g": "umbrella", "card": {"fr": "un parapluie", "en": "an umbrella"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— At the supermarket, over there. Or outside the metro station.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Au", "g": "to the / at the" },
+        { "t": "supermarché", "g": "supermarket" },
+        { "t": ",", "punct": true },
+        { "t": "là-bas", "g": "over there", "card": {"fr": "là-bas", "en": "over there"} },
+        { "t": ".", "punct": true },
+        { "t": "Ou", "g": "or" },
+        { "t": "devant", "g": "in front of" },
+        { "t": "la", "g": "the" },
+        { "t": "station", "g": "station" },
+        { "t": "de", "g": "of / from" },
+        { "t": "métro", "g": "metro" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. And now I'm cold!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "maintenant", "g": "now" },
+        { "t": ",", "punct": true },
+        { "t": "j'ai", "g": "I have", "card": {"fr": "j'ai froid", "en": "I'm cold"} },
+        { "t": "froid", "g": "cold", "card": {"fr": "j'ai froid", "en": "I'm cold"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Right, a hot chocolate, then?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bon", "g": "good / right" },
+        { "t": ",", "punct": true },
+        { "t": "un", "g": "a / one", "card": {"fr": "un chocolat chaud", "en": "a hot chocolate"} },
+        { "t": "chocolat", "g": "chocolate", "card": {"fr": "un chocolat chaud", "en": "a hot chocolate"} },
+        { "t": "chaud", "g": "hot", "card": {"fr": "un chocolat chaud", "en": "a hot chocolate"} },
+        { "t": ",", "punct": true },
+        { "t": "alors", "g": "then" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, good idea!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "bonne", "g": "good", "card": {"fr": "bonne idée", "en": "good idea"} },
+        { "t": "idée", "g": "idea", "card": {"fr": "bonne idée", "en": "good idea"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Two hot chocolates, please.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Deux", "g": "two" },
+        { "t": "chocolats", "g": "chocolates" },
+        { "t": "chauds", "g": "hot" },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— With whipped cream?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Avec", "g": "with" },
+        { "t": "de", "g": "of / from" },
+        { "t": "la", "g": "the", "card": {"fr": "la crème chantilly", "en": "whipped cream"} },
+        { "t": "crème", "g": "cream", "card": {"fr": "la crème chantilly", "en": "whipped cream"} },
+        { "t": "chantilly", "g": "whipped", "card": {"fr": "la crème chantilly", "en": "whipped cream"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, with pleasure!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "avec", "g": "with", "card": {"fr": "avec plaisir", "en": "with pleasure"} },
+        { "t": "plaisir", "g": "pleasure", "card": {"fr": "avec plaisir", "en": "with pleasure"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Ah, that's good! I'm warm now.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Ah", "g": "oh" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "bon", "g": "good / right" },
+        { "t": "!", "punct": true },
+        { "t": "J'ai", "g": "I have", "card": {"fr": "j'ai chaud", "en": "I'm warm"} },
+        { "t": "chaud", "g": "hot", "card": {"fr": "j'ai chaud", "en": "I'm warm"} },
+        { "t": "maintenant", "g": "now" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Look, it's stopped raining!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Regardez", "g": "look" },
+        { "t": ",", "punct": true },
+        { "t": "il", "g": "it / he", "card": {"fr": "il ne pleut plus", "en": "it's stopped raining"} },
+        { "t": "ne", "g": "not (ne … pas)", "card": {"fr": "il ne pleut plus", "en": "it's stopped raining"} },
+        { "t": "pleut", "g": "rains", "card": {"fr": "il ne pleut plus", "en": "it's stopped raining"} },
+        { "t": "plus", "g": "more", "card": {"fr": "il ne pleut plus", "en": "it's stopped raining"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— And here comes the sun!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "voilà", "g": "here you are" },
+        { "t": "le", "g": "the" },
+        { "t": "soleil", "g": "sun" },
+        { "t": "!", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "il fait froid",
+      "en": "it's cold",
+      "example": "Il fait froid en mars."
+    },
+    {
+      "fr": "il pleut",
+      "en": "it's raining",
+      "example": "Il pleut aujourd'hui."
+    },
+    {
+      "fr": "il y a du vent",
+      "en": "it's windy",
+      "example": "Il y a du vent à Paris."
+    },
+    {
+      "fr": "un parapluie",
+      "en": "an umbrella",
+      "example": "Je cherche un parapluie."
+    },
+    {
+      "fr": "degrés",
+      "en": "degrees",
+      "example": "Il fait dix degrés."
+    },
+    {
+      "fr": "un chocolat chaud",
+      "en": "a hot chocolate",
+      "example": "Un chocolat chaud, s'il vous plaît."
+    },
+    {
+      "fr": "bonne idée",
+      "en": "good idea",
+      "example": "Un café\u00a0? Bonne idée\u00a0!"
+    }
+  ]
+}

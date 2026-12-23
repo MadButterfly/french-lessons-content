@@ -1,0 +1,368 @@
+{
+  "id": "11-presentation",
+  "order": 11,
+  "type": "text",
+  "title": "Je m'appelle…",
+  "topic": "Introducing yourself",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "10-meteo",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Hello! My name is Paul. And you?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonjour", "g": "hello" },
+        { "t": "!", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je m'appelle", "en": "my name is"} },
+        { "t": "m'appelle", "g": "am called", "card": {"fr": "je m'appelle", "en": "my name is"} },
+        { "t": "Paul", "g": "Paul (a name)" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and", "card": {"fr": "et vous ?", "en": "and you?"} },
+        { "t": "vous", "g": "you", "card": {"fr": "et vous ?", "en": "and you?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— My name is Anna. Nice to meet you!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je m'appelle", "en": "my name is"} },
+        { "t": "m'appelle", "g": "am called", "card": {"fr": "je m'appelle", "en": "my name is"} },
+        { "t": "Anna", "g": "Anna (a name)" },
+        { "t": ".", "punct": true },
+        { "t": "Enchantée", "g": "nice to meet you (said by a woman)", "card": {"fr": "enchantée", "en": "nice to meet you"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Nice to meet you! Where are you from?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Enchanté", "g": "nice to meet you", "card": {"fr": "enchanté", "en": "nice to meet you"} },
+        { "t": "!", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous êtes d'où ?", "en": "where are you from?"} },
+        { "t": "êtes", "g": "are", "card": {"fr": "vous êtes d'où ?", "en": "where are you from?"} },
+        { "t": "d'où", "g": "from where", "card": {"fr": "vous êtes d'où ?", "en": "where are you from?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— I come from London. And you?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je viens de", "en": "I come from"} },
+        { "t": "viens", "g": "come", "card": {"fr": "je viens de", "en": "I come from"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "je viens de", "en": "I come from"} },
+        { "t": "Londres", "g": "London" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and", "card": {"fr": "et vous ?", "en": "and you?"} },
+        { "t": "vous", "g": "you", "card": {"fr": "et vous ?", "en": "and you?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— I'm from Lyon, but I live in Paris.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I" },
+        { "t": "suis", "g": "am" },
+        { "t": "de", "g": "of / from" },
+        { "t": "Lyon", "g": "Lyon (a city)" },
+        { "t": ",", "punct": true },
+        { "t": "mais", "g": "but" },
+        { "t": "j'habite", "g": "I live", "card": {"fr": "j'habite à", "en": "I live in"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "j'habite à", "en": "I live in"} },
+        { "t": "Paris", "g": "Paris" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Are you on holiday?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you" },
+        { "t": "êtes", "g": "are" },
+        { "t": "en", "g": "in" },
+        { "t": "vacances", "g": "holiday" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, I'm on holiday for a week.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "je", "g": "I", "card": {"fr": "je suis en vacances", "en": "I'm on holiday"} },
+        { "t": "suis", "g": "am", "card": {"fr": "je suis en vacances", "en": "I'm on holiday"} },
+        { "t": "en", "g": "in", "card": {"fr": "je suis en vacances", "en": "I'm on holiday"} },
+        { "t": "vacances", "g": "holiday", "card": {"fr": "je suis en vacances", "en": "I'm on holiday"} },
+        { "t": "pour", "g": "for / to" },
+        { "t": "une", "g": "a", "card": {"fr": "une semaine", "en": "a week"} },
+        { "t": "semaine", "g": "week", "card": {"fr": "une semaine", "en": "a week"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is it your first time in Paris?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "C'est", "g": "it is", "card": {"fr": "c'est votre première fois à Paris ?", "en": "is it your first time in Paris?"} },
+        { "t": "votre", "g": "your", "card": {"fr": "c'est votre première fois à Paris ?", "en": "is it your first time in Paris?"} },
+        { "t": "première", "g": "first", "card": {"fr": "c'est votre première fois à Paris ?", "en": "is it your first time in Paris?"} },
+        { "t": "fois", "g": "times", "card": {"fr": "c'est votre première fois à Paris ?", "en": "is it your first time in Paris?"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "c'est votre première fois à Paris ?", "en": "is it your first time in Paris?"} },
+        { "t": "Paris", "g": "Paris", "card": {"fr": "c'est votre première fois à Paris ?", "en": "is it your first time in Paris?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, it's the second time. I love Paris!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "la", "g": "the" },
+        { "t": "deuxième", "g": "second" },
+        { "t": "fois", "g": "times" },
+        { "t": ".", "punct": true },
+        { "t": "J'adore", "g": "I love", "card": {"fr": "j'adore", "en": "I love"} },
+        { "t": "Paris", "g": "Paris" },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— What do you do for a living?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous faites quoi dans la vie ?", "en": "what do you do for a living?"} },
+        { "t": "faites", "g": "do", "card": {"fr": "vous faites quoi dans la vie ?", "en": "what do you do for a living?"} },
+        { "t": "quoi", "g": "what", "card": {"fr": "vous faites quoi dans la vie ?", "en": "what do you do for a living?"} },
+        { "t": "dans", "g": "in", "card": {"fr": "vous faites quoi dans la vie ?", "en": "what do you do for a living?"} },
+        { "t": "la", "g": "the", "card": {"fr": "vous faites quoi dans la vie ?", "en": "what do you do for a living?"} },
+        { "t": "vie", "g": "life", "card": {"fr": "vous faites quoi dans la vie ?", "en": "what do you do for a living?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— I'm a nurse. And you?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I" },
+        { "t": "suis", "g": "am" },
+        { "t": "infirmière", "g": "nurse" },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and", "card": {"fr": "et vous ?", "en": "and you?"} },
+        { "t": "vous", "g": "you", "card": {"fr": "et vous ?", "en": "and you?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— I'm a teacher. I teach history.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I" },
+        { "t": "suis", "g": "am" },
+        { "t": "professeur", "g": "teacher" },
+        { "t": ".", "punct": true },
+        { "t": "J'enseigne", "g": "I teach" },
+        { "t": "l'histoire", "g": "history" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— You speak French well!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous parlez bien français", "en": "you speak French well"} },
+        { "t": "parlez", "g": "speak", "card": {"fr": "vous parlez bien français", "en": "you speak French well"} },
+        { "t": "bien", "g": "well", "card": {"fr": "vous parlez bien français", "en": "you speak French well"} },
+        { "t": "français", "g": "French", "card": {"fr": "vous parlez bien français", "en": "you speak French well"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you! A little… I'm learning with an app.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": "!", "punct": true },
+        { "t": "Un", "g": "a / one", "card": {"fr": "un peu", "en": "a little"} },
+        { "t": "peu", "g": "little", "card": {"fr": "un peu", "en": "a little"} },
+        { "t": "…", "punct": true },
+        { "t": "J'apprends", "g": "I'm learning" },
+        { "t": "avec", "g": "with" },
+        { "t": "une", "g": "a" },
+        { "t": "application", "g": "app" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Do you speak English?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous parlez anglais ?", "en": "do you speak English?"} },
+        { "t": "parlez", "g": "speak", "card": {"fr": "vous parlez anglais ?", "en": "do you speak English?"} },
+        { "t": "anglais", "g": "English", "card": {"fr": "vous parlez anglais ?", "en": "do you speak English?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, a little. But let's speak French!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "un", "g": "a / one", "card": {"fr": "un peu", "en": "a little"} },
+        { "t": "peu", "g": "little", "card": {"fr": "un peu", "en": "a little"} },
+        { "t": ".", "punct": true },
+        { "t": "Mais", "g": "but" },
+        { "t": "parlons", "g": "let's speak", "card": {"fr": "parlons français", "en": "let's speak French"} },
+        { "t": "français", "g": "French", "card": {"fr": "parlons français", "en": "let's speak French"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— What do you like doing in Paris?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Qu'est-ce", "g": "what", "card": {"fr": "qu'est-ce que vous aimez faire", "en": "what do you like doing"} },
+        { "t": "que", "g": "that", "card": {"fr": "qu'est-ce que vous aimez faire", "en": "what do you like doing"} },
+        { "t": "vous", "g": "you", "card": {"fr": "qu'est-ce que vous aimez faire", "en": "what do you like doing"} },
+        { "t": "aimez", "g": "like", "card": {"fr": "qu'est-ce que vous aimez faire", "en": "what do you like doing"} },
+        { "t": "faire", "g": "do / make", "card": {"fr": "qu'est-ce que vous aimez faire", "en": "what do you like doing"} },
+        { "t": "à", "g": "to / at" },
+        { "t": "Paris", "g": "Paris" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— I like museums and little cafés.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "J'aime", "g": "I like" },
+        { "t": "les", "g": "the" },
+        { "t": "musées", "g": "museums" },
+        { "t": "et", "g": "and" },
+        { "t": "les", "g": "the" },
+        { "t": "petits", "g": "little" },
+        { "t": "cafés", "g": "cafés" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Me too! Would you like to have a coffee tomorrow?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Moi", "g": "me", "card": {"fr": "moi aussi", "en": "me too"} },
+        { "t": "aussi", "g": "too", "card": {"fr": "moi aussi", "en": "me too"} },
+        { "t": "!", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous voulez prendre un café demain ?", "en": "would you like to have a coffee tomorrow?"} },
+        { "t": "voulez", "g": "want", "card": {"fr": "vous voulez prendre un café demain ?", "en": "would you like to have a coffee tomorrow?"} },
+        { "t": "prendre", "g": "have / take", "card": {"fr": "vous voulez prendre un café demain ?", "en": "would you like to have a coffee tomorrow?"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "vous voulez prendre un café demain ?", "en": "would you like to have a coffee tomorrow?"} },
+        { "t": "café", "g": "coffee", "card": {"fr": "vous voulez prendre un café demain ?", "en": "would you like to have a coffee tomorrow?"} },
+        { "t": "demain", "g": "tomorrow", "card": {"fr": "vous voulez prendre un café demain ?", "en": "would you like to have a coffee tomorrow?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— With pleasure! Do you have a phone number?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Avec", "g": "with", "card": {"fr": "avec plaisir", "en": "with pleasure"} },
+        { "t": "plaisir", "g": "pleasure", "card": {"fr": "avec plaisir", "en": "with pleasure"} },
+        { "t": "!", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous avez un numéro de téléphone ?", "en": "do you have a phone number?"} },
+        { "t": "avez", "g": "have", "card": {"fr": "vous avez un numéro de téléphone ?", "en": "do you have a phone number?"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "vous avez un numéro de téléphone ?", "en": "do you have a phone number?"} },
+        { "t": "numéro", "g": "number", "card": {"fr": "vous avez un numéro de téléphone ?", "en": "do you have a phone number?"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "vous avez un numéro de téléphone ?", "en": "do you have a phone number?"} },
+        { "t": "téléphone", "g": "phone", "card": {"fr": "vous avez un numéro de téléphone ?", "en": "do you have a phone number?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, here's my number.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "voilà", "g": "here you are" },
+        { "t": "mon", "g": "my" },
+        { "t": "numéro", "g": "number" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. See you tomorrow, Paul!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "À", "g": "to / at", "card": {"fr": "à demain", "en": "see you tomorrow"} },
+        { "t": "demain", "g": "tomorrow", "card": {"fr": "à demain", "en": "see you tomorrow"} },
+        { "t": ",", "punct": true },
+        { "t": "Paul", "g": "Paul (a name)" },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— See you tomorrow, Anna!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "À", "g": "to / at", "card": {"fr": "à demain", "en": "see you tomorrow"} },
+        { "t": "demain", "g": "tomorrow", "card": {"fr": "à demain", "en": "see you tomorrow"} },
+        { "t": ",", "punct": true },
+        { "t": "Anna", "g": "Anna (a name)" },
+        { "t": "!", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "je m'appelle",
+      "en": "my name is",
+      "example": "Je m'appelle Anna."
+    },
+    {
+      "fr": "et vous ?",
+      "en": "and you?",
+      "example": "Je suis en vacances. Et vous\u00a0?"
+    },
+    {
+      "fr": "enchanté",
+      "en": "nice to meet you",
+      "example": "Enchanté, madame."
+    },
+    {
+      "fr": "vous êtes d'où ?",
+      "en": "where are you from?",
+      "example": "Bonjour\u00a0! Vous êtes d'où\u00a0?"
+    },
+    {
+      "fr": "je viens de",
+      "en": "I come from",
+      "example": "Je viens de Manchester."
+    },
+    {
+      "fr": "je suis en vacances",
+      "en": "I'm on holiday",
+      "example": "Je suis en vacances à Paris."
+    },
+    {
+      "fr": "une semaine",
+      "en": "a week",
+      "example": "Je suis à Paris pour une semaine."
+    },
+    {
+      "fr": "un peu",
+      "en": "a little",
+      "example": "Je parle un peu français."
+    }
+  ]
+}

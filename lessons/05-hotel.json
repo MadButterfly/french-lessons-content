@@ -1,0 +1,396 @@
+{
+  "id": "05-hotel",
+  "order": 5,
+  "type": "text",
+  "title": "À l'hôtel",
+  "topic": "Checking in",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "04-restaurant",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Good evening. I have a booking in the name of Smith.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonsoir", "g": "good evening" },
+        { "t": ".", "punct": true },
+        { "t": "J'ai", "g": "I have", "card": {"fr": "j'ai une réservation", "en": "I have a booking"} },
+        { "t": "une", "g": "a", "card": {"fr": "j'ai une réservation", "en": "I have a booking"} },
+        { "t": "réservation", "g": "booking", "card": {"fr": "j'ai une réservation", "en": "I have a booking"} },
+        { "t": "au", "g": "to the / at the", "card": {"fr": "au nom de", "en": "in the name of"} },
+        { "t": "nom", "g": "name", "card": {"fr": "au nom de", "en": "in the name of"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "au nom de", "en": "in the name of"} },
+        { "t": "Smith", "g": "Smith (a name)" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— One moment… Yes, madam. A room for two nights?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Un", "g": "a / one", "card": {"fr": "un instant", "en": "one moment"} },
+        { "t": "instant", "g": "moment", "card": {"fr": "un instant", "en": "one moment"} },
+        { "t": "…", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "madame", "g": "madam" },
+        { "t": ".", "punct": true },
+        { "t": "Une", "g": "a", "card": {"fr": "une chambre", "en": "a room"} },
+        { "t": "chambre", "g": "room", "card": {"fr": "une chambre", "en": "a room"} },
+        { "t": "pour", "g": "for / to" },
+        { "t": "deux", "g": "two" },
+        { "t": "nuits", "g": "nights" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, that's right.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is", "card": {"fr": "c'est ça", "en": "that's right"} },
+        { "t": "ça", "g": "that", "card": {"fr": "c'est ça", "en": "that's right"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Your passport, please.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Votre", "g": "your", "card": {"fr": "votre passeport", "en": "your passport"} },
+        { "t": "passeport", "g": "passport", "card": {"fr": "votre passeport", "en": "your passport"} },
+        { "t": ",", "punct": true },
+        { "t": "s'il", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "vous", "g": "you", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": "plaît", "g": "please", "card": {"fr": "s'il vous plaît", "en": "please"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Here you are.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. Here's the key: room twelve, on the first floor.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": "la", "g": "the", "card": {"fr": "la clé", "en": "the key"} },
+        { "t": "clé", "g": "key", "card": {"fr": "la clé", "en": "the key"} },
+        { "t": ":", "punct": true },
+        { "t": "chambre", "g": "room" },
+        { "t": "douze", "g": "twelve" },
+        { "t": ",", "punct": true },
+        { "t": "au", "g": "to the / at the", "card": {"fr": "au premier étage", "en": "on the first floor"} },
+        { "t": "premier", "g": "first", "card": {"fr": "au premier étage", "en": "on the first floor"} },
+        { "t": "étage", "g": "floor", "card": {"fr": "au premier étage", "en": "on the first floor"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is there a lift?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il y a un ascenseur ?", "en": "is there a lift?"} },
+        { "t": "y", "g": "there is (il y a)", "card": {"fr": "il y a un ascenseur ?", "en": "is there a lift?"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il y a un ascenseur ?", "en": "is there a lift?"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "il y a un ascenseur ?", "en": "is there a lift?"} },
+        { "t": "ascenseur", "g": "lift", "card": {"fr": "il y a un ascenseur ?", "en": "is there a lift?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, on the right, after reception.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at", "card": {"fr": "à droite", "en": "on the right"} },
+        { "t": "droite", "g": "right", "card": {"fr": "à droite", "en": "on the right"} },
+        { "t": ",", "punct": true },
+        { "t": "après", "g": "after" },
+        { "t": "la", "g": "the" },
+        { "t": "réception", "g": "reception" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. What time is breakfast?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Le", "g": "the", "card": {"fr": "le petit-déjeuner", "en": "breakfast"} },
+        { "t": "petit-déjeuner", "g": "breakfast", "card": {"fr": "le petit-déjeuner", "en": "breakfast"} },
+        { "t": "est", "g": "is" },
+        { "t": "à", "g": "to / at", "card": {"fr": "à quelle heure ?", "en": "at what time?"} },
+        { "t": "quelle", "g": "what", "card": {"fr": "à quelle heure ?", "en": "at what time?"} },
+        { "t": "heure", "g": "hour / time", "card": {"fr": "à quelle heure ?", "en": "at what time?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— From seven to ten, in the dining room on the ground floor.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "De", "g": "of / from" },
+        { "t": "sept", "g": "seven" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": "à", "g": "to / at" },
+        { "t": "dix", "g": "ten" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": ",", "punct": true },
+        { "t": "dans", "g": "in" },
+        { "t": "la", "g": "the" },
+        { "t": "salle", "g": "room" },
+        { "t": "au", "g": "to the / at the", "card": {"fr": "au rez-de-chaussée", "en": "on the ground floor"} },
+        { "t": "rez-de-chaussée", "g": "ground floor", "card": {"fr": "au rez-de-chaussée", "en": "on the ground floor"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Is it included in the price?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il est compris dans le prix ?", "en": "is it included in the price?"} },
+        { "t": "est", "g": "is", "card": {"fr": "il est compris dans le prix ?", "en": "is it included in the price?"} },
+        { "t": "compris", "g": "included", "card": {"fr": "il est compris dans le prix ?", "en": "is it included in the price?"} },
+        { "t": "dans", "g": "in", "card": {"fr": "il est compris dans le prix ?", "en": "is it included in the price?"} },
+        { "t": "le", "g": "the", "card": {"fr": "il est compris dans le prix ?", "en": "is it included in the price?"} },
+        { "t": "prix", "g": "price", "card": {"fr": "il est compris dans le prix ?", "en": "is it included in the price?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, it's fifteen euros per person.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "quinze", "g": "fifteen" },
+        { "t": "euros", "g": "euros" },
+        { "t": "par", "g": "per", "card": {"fr": "par personne", "en": "per person"} },
+        { "t": "personne", "g": "person", "card": {"fr": "par personne", "en": "per person"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— OK. And what's the wifi password?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "D'accord", "g": "OK", "card": {"fr": "d'accord", "en": "OK"} },
+        { "t": ".", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "le", "g": "the" },
+        { "t": "wifi", "g": "wifi" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "quel", "g": "which" },
+        { "t": "mot", "g": "word", "card": {"fr": "mot de passe", "en": "password"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "mot de passe", "en": "password"} },
+        { "t": "passe", "g": "goes", "card": {"fr": "mot de passe", "en": "password"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— It's on the card, with the key.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Il", "g": "it / he" },
+        { "t": "est", "g": "is" },
+        { "t": "sur", "g": "on" },
+        { "t": "la", "g": "the" },
+        { "t": "carte", "g": "card / menu" },
+        { "t": ",", "punct": true },
+        { "t": "avec", "g": "with" },
+        { "t": "la", "g": "the", "card": {"fr": "la clé", "en": "the key"} },
+        { "t": "clé", "g": "key", "card": {"fr": "la clé", "en": "the key"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Perfect. What time do I have to check out?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Parfait", "g": "perfect" },
+        { "t": ".", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je dois libérer la chambre à quelle heure ?", "en": "what time do I have to check out?"} },
+        { "t": "dois", "g": "must", "card": {"fr": "je dois libérer la chambre à quelle heure ?", "en": "what time do I have to check out?"} },
+        { "t": "libérer", "g": "free up", "card": {"fr": "je dois libérer la chambre à quelle heure ?", "en": "what time do I have to check out?"} },
+        { "t": "la", "g": "the", "card": {"fr": "je dois libérer la chambre à quelle heure ?", "en": "what time do I have to check out?"} },
+        { "t": "chambre", "g": "room", "card": {"fr": "je dois libérer la chambre à quelle heure ?", "en": "what time do I have to check out?"} },
+        { "t": "à", "g": "to / at", "card": {"fr": "je dois libérer la chambre à quelle heure ?", "en": "what time do I have to check out?"} },
+        { "t": "quelle", "g": "what", "card": {"fr": "je dois libérer la chambre à quelle heure ?", "en": "what time do I have to check out?"} },
+        { "t": "heure", "g": "hour / time", "card": {"fr": "je dois libérer la chambre à quelle heure ?", "en": "what time do I have to check out?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Before eleven. You can leave your luggage here afterwards.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Avant", "g": "before" },
+        { "t": "onze", "g": "eleven" },
+        { "t": "heures", "g": "o'clock" },
+        { "t": ".", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous pouvez laisser vos bagages", "en": "you can leave your luggage"} },
+        { "t": "pouvez", "g": "can", "card": {"fr": "vous pouvez laisser vos bagages", "en": "you can leave your luggage"} },
+        { "t": "laisser", "g": "leave", "card": {"fr": "vous pouvez laisser vos bagages", "en": "you can leave your luggage"} },
+        { "t": "vos", "g": "your", "card": {"fr": "vous pouvez laisser vos bagages", "en": "you can leave your luggage"} },
+        { "t": "bagages", "g": "luggage", "card": {"fr": "vous pouvez laisser vos bagages", "en": "you can leave your luggage"} },
+        { "t": "ici", "g": "here" },
+        { "t": "après", "g": "after" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you. Good night!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Bonne", "g": "good", "card": {"fr": "bonne nuit", "en": "good night"} },
+        { "t": "nuit", "g": "night", "card": {"fr": "bonne nuit", "en": "good night"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Good night, madam!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonne", "g": "good", "card": {"fr": "bonne nuit", "en": "good night"} },
+        { "t": "nuit", "g": "night", "card": {"fr": "bonne nuit", "en": "good night"} },
+        { "t": ",", "punct": true },
+        { "t": "madame", "g": "madam" },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Hello! Excuse me, there are no towels in my room.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonjour", "g": "hello" },
+        { "t": "!", "punct": true },
+        { "t": "Excusez-moi", "g": "excuse me", "card": {"fr": "excusez-moi", "en": "excuse me"} },
+        { "t": ",", "punct": true },
+        { "t": "il", "g": "it / he", "card": {"fr": "il n'y a pas de", "en": "there is no"} },
+        { "t": "n'y", "g": "not there", "card": {"fr": "il n'y a pas de", "en": "there is no"} },
+        { "t": "a", "g": "there is (il y a)", "card": {"fr": "il n'y a pas de", "en": "there is no"} },
+        { "t": "pas", "g": "not (ne … pas)", "card": {"fr": "il n'y a pas de", "en": "there is no"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "il n'y a pas de", "en": "there is no"} },
+        { "t": "serviettes", "g": "towels" },
+        { "t": "dans", "g": "in" },
+        { "t": "ma", "g": "my" },
+        { "t": "chambre", "g": "room" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Oh, sorry! I'll bring them right away.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oh", "g": "oh" },
+        { "t": ",", "punct": true },
+        { "t": "pardon", "g": "sorry" },
+        { "t": "!", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je les apporte tout de suite", "en": "I'll bring them right away"} },
+        { "t": "les", "g": "the", "card": {"fr": "je les apporte tout de suite", "en": "I'll bring them right away"} },
+        { "t": "apporte", "g": "bring", "card": {"fr": "je les apporte tout de suite", "en": "I'll bring them right away"} },
+        { "t": "tout", "g": "very", "card": {"fr": "je les apporte tout de suite", "en": "I'll bring them right away"} },
+        { "t": "de", "g": "of / from", "card": {"fr": "je les apporte tout de suite", "en": "I'll bring them right away"} },
+        { "t": "suite", "g": "following", "card": {"fr": "je les apporte tout de suite", "en": "I'll bring them right away"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— And the shower doesn't work very well.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "la", "g": "the" },
+        { "t": "douche", "g": "shower" },
+        { "t": "ne", "g": "not (ne … pas)", "card": {"fr": "ne marche pas", "en": "doesn't work"} },
+        { "t": "marche", "g": "works", "card": {"fr": "ne marche pas", "en": "doesn't work"} },
+        { "t": "pas", "g": "not (ne … pas)", "card": {"fr": "ne marche pas", "en": "doesn't work"} },
+        { "t": "très", "g": "very" },
+        { "t": "bien", "g": "well" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— I'm sorry. I'll call the technician.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je suis désolé", "en": "I'm sorry"} },
+        { "t": "suis", "g": "am", "card": {"fr": "je suis désolé", "en": "I'm sorry"} },
+        { "t": "désolé", "g": "sorry", "card": {"fr": "je suis désolé", "en": "I'm sorry"} },
+        { "t": ".", "punct": true },
+        { "t": "J'appelle", "g": "I call" },
+        { "t": "le", "g": "the" },
+        { "t": "technicien", "g": "technician" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you very much.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you", "card": {"fr": "merci beaucoup", "en": "thank you very much"} },
+        { "t": "beaucoup", "g": "very much", "card": {"fr": "merci beaucoup", "en": "thank you very much"} },
+        { "t": ".", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "j'ai une réservation",
+      "en": "I have a booking",
+      "example": "J'ai une réservation pour deux nuits."
+    },
+    {
+      "fr": "au nom de",
+      "en": "in the name of",
+      "example": "Une table au nom de Smith."
+    },
+    {
+      "fr": "une chambre",
+      "en": "a room",
+      "example": "Une chambre pour une nuit, s'il vous plaît."
+    },
+    {
+      "fr": "la clé",
+      "en": "the key",
+      "example": "La clé, s'il vous plaît."
+    },
+    {
+      "fr": "c'est ça",
+      "en": "that's right",
+      "example": "Deux nuits\u00a0? Oui, c'est ça."
+    },
+    {
+      "fr": "le petit-déjeuner",
+      "en": "breakfast",
+      "example": "Le petit-déjeuner, c'est combien\u00a0?"
+    },
+    {
+      "fr": "à quelle heure ?",
+      "en": "at what time?",
+      "example": "Le musée ouvre à quelle heure\u00a0?"
+    },
+    {
+      "fr": "bonne nuit",
+      "en": "good night",
+      "example": "Merci, bonne nuit\u00a0!"
+    }
+  ]
+}

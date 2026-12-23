@@ -1,0 +1,381 @@
+{
+  "id": "09-magasin",
+  "order": 9,
+  "type": "text",
+  "title": "Au magasin",
+  "topic": "Shopping for clothes",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "08-heure",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Hello, madam! Can I help you?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bonjour", "g": "hello" },
+        { "t": ",", "punct": true },
+        { "t": "madame", "g": "madam" },
+        { "t": "!", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je peux vous aider ?", "en": "can I help you?"} },
+        { "t": "peux", "g": "can", "card": {"fr": "je peux vous aider ?", "en": "can I help you?"} },
+        { "t": "vous", "g": "you", "card": {"fr": "je peux vous aider ?", "en": "can I help you?"} },
+        { "t": "aider", "g": "help", "card": {"fr": "je peux vous aider ?", "en": "can I help you?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— I'm just looking, thank you.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je regarde", "en": "I'm just looking"} },
+        { "t": "regarde", "g": "look", "card": {"fr": "je regarde", "en": "I'm just looking"} },
+        { "t": ",", "punct": true },
+        { "t": "merci", "g": "thank you" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Actually, yes. I'm looking for a jumper, size M.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "En", "g": "in", "card": {"fr": "en fait", "en": "actually"} },
+        { "t": "fait", "g": "is (for weather)", "card": {"fr": "en fait", "en": "actually"} },
+        { "t": ",", "punct": true },
+        { "t": "oui", "g": "yes" },
+        { "t": ".", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je cherche", "en": "I'm looking for"} },
+        { "t": "cherche", "g": "am looking for", "card": {"fr": "je cherche", "en": "I'm looking for"} },
+        { "t": "un", "g": "a / one" },
+        { "t": "pull", "g": "jumper" },
+        { "t": ",", "punct": true },
+        { "t": "taille", "g": "size" },
+        { "t": "M", "g": "M (medium)" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— The jumpers are here. What colour?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Les", "g": "the" },
+        { "t": "pulls", "g": "jumpers" },
+        { "t": "sont", "g": "are" },
+        { "t": "ici", "g": "here" },
+        { "t": ".", "punct": true },
+        { "t": "Quelle", "g": "what", "card": {"fr": "quelle couleur ?", "en": "what colour?"} },
+        { "t": "couleur", "g": "colour", "card": {"fr": "quelle couleur ?", "en": "what colour?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Blue, or maybe grey.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Bleu", "g": "blue" },
+        { "t": ",", "punct": true },
+        { "t": "ou", "g": "or" },
+        { "t": "peut-être", "g": "maybe" },
+        { "t": "gris", "g": "grey" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Here you are, in blue. Would you like to try it on?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": ",", "punct": true },
+        { "t": "en", "g": "in" },
+        { "t": "bleu", "g": "blue" },
+        { "t": ".", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous voulez essayer ?", "en": "would you like to try it on?"} },
+        { "t": "voulez", "g": "want", "card": {"fr": "vous voulez essayer ?", "en": "would you like to try it on?"} },
+        { "t": "essayer", "g": "to try on", "card": {"fr": "vous voulez essayer ?", "en": "would you like to try it on?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, thank you. Where are the fitting rooms?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "merci", "g": "thank you" },
+        { "t": ".", "punct": true },
+        { "t": "Où", "g": "where", "card": {"fr": "où sont les cabines ?", "en": "where are the fitting rooms?"} },
+        { "t": "sont", "g": "are", "card": {"fr": "où sont les cabines ?", "en": "where are the fitting rooms?"} },
+        { "t": "les", "g": "the", "card": {"fr": "où sont les cabines ?", "en": "where are the fitting rooms?"} },
+        { "t": "cabines", "g": "fitting rooms", "card": {"fr": "où sont les cabines ?", "en": "where are the fitting rooms?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— At the back, on the right.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Au", "g": "to the / at the", "card": {"fr": "au fond", "en": "at the back"} },
+        { "t": "fond", "g": "back", "card": {"fr": "au fond", "en": "at the back"} },
+        { "t": ",", "punct": true },
+        { "t": "à", "g": "to / at", "card": {"fr": "à droite", "en": "on the right"} },
+        { "t": "droite", "g": "right", "card": {"fr": "à droite", "en": "on the right"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Oh, it's too small! Do you have size L?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oh", "g": "oh" },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "trop", "g": "too", "card": {"fr": "trop petit", "en": "too small"} },
+        { "t": "petit", "g": "small", "card": {"fr": "trop petit", "en": "too small"} },
+        { "t": "!", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous avez", "en": "do you have"} },
+        { "t": "avez", "g": "have", "card": {"fr": "vous avez", "en": "do you have"} },
+        { "t": "la", "g": "the", "card": {"fr": "la taille", "en": "the size"} },
+        { "t": "taille", "g": "size", "card": {"fr": "la taille", "en": "the size"} },
+        { "t": "L", "g": "L (large)" },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, of course. Here you are.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "bien", "g": "well", "card": {"fr": "bien sûr", "en": "of course"} },
+        { "t": "sûr", "g": "sure", "card": {"fr": "bien sûr", "en": "of course"} },
+        { "t": ".", "punct": true },
+        { "t": "Voilà", "g": "here you are" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— That's fine, it's perfect. How much does it cost?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Ça", "g": "that", "card": {"fr": "ça va", "en": "that's fine"} },
+        { "t": "va", "g": "goes", "card": {"fr": "ça va", "en": "that's fine"} },
+        { "t": ",", "punct": true },
+        { "t": "c'est", "g": "it is" },
+        { "t": "parfait", "g": "perfect" },
+        { "t": ".", "punct": true },
+        { "t": "Il", "g": "it / he", "card": {"fr": "il coûte combien ?", "en": "how much does it cost?"} },
+        { "t": "coûte", "g": "costs", "card": {"fr": "il coûte combien ?", "en": "how much does it cost?"} },
+        { "t": "combien", "g": "how much", "card": {"fr": "il coûte combien ?", "en": "how much does it cost?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Forty-five euros. But it's on sale: twenty percent off.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Quarante-cinq", "g": "forty-five" },
+        { "t": "euros", "g": "euros" },
+        { "t": ".", "punct": true },
+        { "t": "Mais", "g": "but" },
+        { "t": "il", "g": "it / he" },
+        { "t": "est", "g": "is" },
+        { "t": "en", "g": "in", "card": {"fr": "en solde", "en": "on sale"} },
+        { "t": "solde", "g": "sale", "card": {"fr": "en solde", "en": "on sale"} },
+        { "t": ":", "punct": true },
+        { "t": "moins", "g": "less / minus" },
+        { "t": "vingt", "g": "twenty" },
+        { "t": "pour", "g": "for / to", "card": {"fr": "pour cent", "en": "percent"} },
+        { "t": "cent", "g": "hundred", "card": {"fr": "pour cent", "en": "percent"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Great! And this scarf, is it silk?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Super", "g": "great" },
+        { "t": "!", "punct": true },
+        { "t": "Et", "g": "and" },
+        { "t": "ce", "g": "this" },
+        { "t": "foulard", "g": "scarf" },
+        { "t": ",", "punct": true },
+        { "t": "il", "g": "it / he" },
+        { "t": "est", "g": "is" },
+        { "t": "en", "g": "in", "card": {"fr": "en soie ?", "en": "silk?"} },
+        { "t": "soie", "g": "silk", "card": {"fr": "en soie ?", "en": "silk?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes, silk. It's made in France.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ",", "punct": true },
+        { "t": "en", "g": "in" },
+        { "t": "soie", "g": "silk" },
+        { "t": ".", "punct": true },
+        { "t": "Il", "g": "it / he" },
+        { "t": "est", "g": "is" },
+        { "t": "fabriqué", "g": "made", "card": {"fr": "fabriqué en France", "en": "made in France"} },
+        { "t": "en", "g": "in", "card": {"fr": "fabriqué en France", "en": "made in France"} },
+        { "t": "France", "g": "France", "card": {"fr": "fabriqué en France", "en": "made in France"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— It's a present for my mother. Can you gift-wrap it?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "C'est", "g": "it is", "card": {"fr": "c'est un cadeau", "en": "it's a present"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "c'est un cadeau", "en": "it's a present"} },
+        { "t": "cadeau", "g": "present", "card": {"fr": "c'est un cadeau", "en": "it's a present"} },
+        { "t": "pour", "g": "for / to" },
+        { "t": "ma", "g": "my" },
+        { "t": "mère", "g": "mother" },
+        { "t": ".", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous pouvez faire un paquet cadeau ?", "en": "can you gift-wrap it?"} },
+        { "t": "pouvez", "g": "can", "card": {"fr": "vous pouvez faire un paquet cadeau ?", "en": "can you gift-wrap it?"} },
+        { "t": "faire", "g": "do / make", "card": {"fr": "vous pouvez faire un paquet cadeau ?", "en": "can you gift-wrap it?"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "vous pouvez faire un paquet cadeau ?", "en": "can you gift-wrap it?"} },
+        { "t": "paquet", "g": "parcel", "card": {"fr": "vous pouvez faire un paquet cadeau ?", "en": "can you gift-wrap it?"} },
+        { "t": "cadeau", "g": "present", "card": {"fr": "vous pouvez faire un paquet cadeau ?", "en": "can you gift-wrap it?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— With pleasure.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Avec", "g": "with", "card": {"fr": "avec plaisir", "en": "with pleasure"} },
+        { "t": "plaisir", "g": "pleasure", "card": {"fr": "avec plaisir", "en": "with pleasure"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Can I pay by card?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Je", "g": "I", "card": {"fr": "je peux", "en": "can I"} },
+        { "t": "peux", "g": "can", "card": {"fr": "je peux", "en": "can I"} },
+        { "t": "payer", "g": "pay" },
+        { "t": "par", "g": "per", "card": {"fr": "par carte", "en": "by card"} },
+        { "t": "carte", "g": "card / menu", "card": {"fr": "par carte", "en": "by card"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— Yes. Would you like a bag?",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Oui", "g": "yes" },
+        { "t": ".", "punct": true },
+        { "t": "Vous", "g": "you", "card": {"fr": "vous voulez un sac ?", "en": "would you like a bag?"} },
+        { "t": "voulez", "g": "want", "card": {"fr": "vous voulez un sac ?", "en": "would you like a bag?"} },
+        { "t": "un", "g": "a / one", "card": {"fr": "vous voulez un sac ?", "en": "would you like a bag?"} },
+        { "t": "sac", "g": "bag", "card": {"fr": "vous voulez un sac ?", "en": "would you like a bag?"} },
+        { "t": "?", "punct": true }
+      ]
+    },
+    {
+      "en": "— No, thank you, I have a bag.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Non", "g": "no" },
+        { "t": ",", "punct": true },
+        { "t": "merci", "g": "thank you" },
+        { "t": ",", "punct": true },
+        { "t": "j'ai", "g": "I have" },
+        { "t": "un", "g": "a / one", "card": {"fr": "un sac", "en": "a bag"} },
+        { "t": "sac", "g": "bag", "card": {"fr": "un sac", "en": "a bag"} },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Keep the receipt. You can exchange it within thirty days.",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Gardez", "g": "keep", "card": {"fr": "gardez le ticket", "en": "keep the receipt"} },
+        { "t": "le", "g": "the", "card": {"fr": "gardez le ticket", "en": "keep the receipt"} },
+        { "t": "ticket", "g": "receipt / ticket", "card": {"fr": "gardez le ticket", "en": "keep the receipt"} },
+        { "t": ".", "punct": true },
+        { "t": "Vous", "g": "you" },
+        { "t": "pouvez", "g": "can" },
+        { "t": "échanger", "g": "exchange" },
+        { "t": "pendant", "g": "during / for" },
+        { "t": "trente", "g": "thirty" },
+        { "t": "jours", "g": "days" },
+        { "t": ".", "punct": true }
+      ]
+    },
+    {
+      "en": "— Thank you very much. Goodbye!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Merci", "g": "thank you", "card": {"fr": "merci beaucoup", "en": "thank you very much"} },
+        { "t": "beaucoup", "g": "very much", "card": {"fr": "merci beaucoup", "en": "thank you very much"} },
+        { "t": ".", "punct": true },
+        { "t": "Au", "g": "to the / at the", "card": {"fr": "au revoir", "en": "goodbye"} },
+        { "t": "revoir", "g": "goodbye", "card": {"fr": "au revoir", "en": "goodbye"} },
+        { "t": "!", "punct": true }
+      ]
+    },
+    {
+      "en": "— Goodbye, madam, have a good day!",
+      "tokens": [
+        { "t": "—", "punct": true },
+        { "t": "Au", "g": "to the / at the", "card": {"fr": "au revoir", "en": "goodbye"} },
+        { "t": "revoir", "g": "goodbye", "card": {"fr": "au revoir", "en": "goodbye"} },
+        { "t": ",", "punct": true },
+        { "t": "madame", "g": "madam" },
+        { "t": ",", "punct": true },
+        { "t": "bonne", "g": "good", "card": {"fr": "bonne journée", "en": "have a good day"} },
+        { "t": "journée", "g": "day", "card": {"fr": "bonne journée", "en": "have a good day"} },
+        { "t": "!", "punct": true }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "je cherche",
+      "en": "I'm looking for",
+      "example": "Je cherche la gare."
+    },
+    {
+      "fr": "la taille",
+      "en": "the size",
+      "example": "Vous avez la taille M\u00a0?"
+    },
+    {
+      "fr": "trop petit",
+      "en": "too small",
+      "example": "Le pull est trop petit."
+    },
+    {
+      "fr": "vous avez",
+      "en": "do you have / you have",
+      "example": "Vous avez un sac\u00a0?"
+    },
+    {
+      "fr": "je peux",
+      "en": "I can / can I",
+      "example": "Je peux essayer\u00a0?"
+    },
+    {
+      "fr": "par carte",
+      "en": "by card",
+      "example": "Je paie par carte."
+    },
+    {
+      "fr": "un sac",
+      "en": "a bag",
+      "example": "Un sac, s'il vous plaît."
+    },
+    {
+      "fr": "bien sûr",
+      "en": "of course",
+      "example": "Oui, bien sûr\u00a0!"
+    }
+  ]
+}
