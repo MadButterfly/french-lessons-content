@@ -1,0 +1,1295 @@
+{
+  "id": "13-boulangerie",
+  "order": 13,
+  "type": "text",
+  "title": "À la boulangerie",
+  "topic": "Bread and pastries",
+  "level": "A1",
+  "unlock": {
+    "afterLesson": "12-secours",
+    "minKnownWords": 0
+  },
+  "lines": [
+    {
+      "en": "— Hello, sir! What would you like?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Bonjour",
+          "g": "hello"
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "monsieur",
+          "g": "sir"
+        },
+        {
+          "t": "!",
+          "punct": true
+        },
+        {
+          "t": "Vous",
+          "g": "you",
+          "card": {
+            "fr": "vous désirez ?",
+            "en": "what would you like?"
+          }
+        },
+        {
+          "t": "désirez",
+          "g": "wish",
+          "card": {
+            "fr": "vous désirez ?",
+            "en": "what would you like?"
+          }
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Hello! I would like a baguette, please.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Bonjour",
+          "g": "hello"
+        },
+        {
+          "t": "!",
+          "punct": true
+        },
+        {
+          "t": "Je",
+          "g": "I",
+          "card": {
+            "fr": "je voudrais",
+            "en": "I would like"
+          }
+        },
+        {
+          "t": "voudrais",
+          "g": "would like",
+          "card": {
+            "fr": "je voudrais",
+            "en": "I would like"
+          }
+        },
+        {
+          "t": "une",
+          "g": "a",
+          "card": {
+            "fr": "une baguette",
+            "en": "a baguette"
+          }
+        },
+        {
+          "t": "baguette",
+          "g": "baguette",
+          "card": {
+            "fr": "une baguette",
+            "en": "a baguette"
+          }
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "s'il",
+          "g": "if it",
+          "card": {
+            "fr": "s'il vous plaît",
+            "en": "please"
+          }
+        },
+        {
+          "t": "vous",
+          "g": "you",
+          "card": {
+            "fr": "s'il vous plaît",
+            "en": "please"
+          }
+        },
+        {
+          "t": "plaît",
+          "g": "pleases",
+          "card": {
+            "fr": "s'il vous plaît",
+            "en": "please"
+          }
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Well baked or not too baked?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Bien",
+          "g": "well",
+          "card": {
+            "fr": "bien cuite",
+            "en": "well baked"
+          }
+        },
+        {
+          "t": "cuite",
+          "g": "baked",
+          "card": {
+            "fr": "bien cuite",
+            "en": "well baked"
+          }
+        },
+        {
+          "t": "ou",
+          "g": "or"
+        },
+        {
+          "t": "pas",
+          "g": "not",
+          "card": {
+            "fr": "pas trop",
+            "en": "not too"
+          }
+        },
+        {
+          "t": "trop",
+          "g": "too",
+          "card": {
+            "fr": "pas trop",
+            "en": "not too"
+          }
+        },
+        {
+          "t": "cuite",
+          "g": "baked"
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Well baked, please.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Bien",
+          "g": "well",
+          "card": {
+            "fr": "bien cuite",
+            "en": "well baked"
+          }
+        },
+        {
+          "t": "cuite",
+          "g": "baked",
+          "card": {
+            "fr": "bien cuite",
+            "en": "well baked"
+          }
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "s'il",
+          "g": "if it",
+          "card": {
+            "fr": "s'il vous plaît",
+            "en": "please"
+          }
+        },
+        {
+          "t": "vous",
+          "g": "you",
+          "card": {
+            "fr": "s'il vous plaît",
+            "en": "please"
+          }
+        },
+        {
+          "t": "plaît",
+          "g": "pleases",
+          "card": {
+            "fr": "s'il vous plaît",
+            "en": "please"
+          }
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Here you are. Anything else?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Voilà",
+          "g": "here you are"
+        },
+        {
+          "t": ".",
+          "punct": true
+        },
+        {
+          "t": "Autre",
+          "g": "other",
+          "card": {
+            "fr": "autre chose ?",
+            "en": "anything else?"
+          }
+        },
+        {
+          "t": "chose",
+          "g": "thing",
+          "card": {
+            "fr": "autre chose ?",
+            "en": "anything else?"
+          }
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Yes. What is that, over there?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Oui",
+          "g": "yes"
+        },
+        {
+          "t": ".",
+          "punct": true
+        },
+        {
+          "t": "Qu'est-ce",
+          "g": "what is it",
+          "card": {
+            "fr": "qu'est-ce que c'est ?",
+            "en": "what is it?"
+          }
+        },
+        {
+          "t": "que",
+          "g": "that",
+          "card": {
+            "fr": "qu'est-ce que c'est ?",
+            "en": "what is it?"
+          }
+        },
+        {
+          "t": "c'est",
+          "g": "it is",
+          "card": {
+            "fr": "qu'est-ce que c'est ?",
+            "en": "what is it?"
+          }
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "là-bas",
+          "g": "over there"
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— It's an apple tart. It's made here.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "C'est",
+          "g": "it is"
+        },
+        {
+          "t": "une",
+          "g": "a",
+          "card": {
+            "fr": "une tarte aux pommes",
+            "en": "an apple tart"
+          }
+        },
+        {
+          "t": "tarte",
+          "g": "tart",
+          "card": {
+            "fr": "une tarte aux pommes",
+            "en": "an apple tart"
+          }
+        },
+        {
+          "t": "aux",
+          "g": "with",
+          "card": {
+            "fr": "une tarte aux pommes",
+            "en": "an apple tart"
+          }
+        },
+        {
+          "t": "pommes",
+          "g": "apples",
+          "card": {
+            "fr": "une tarte aux pommes",
+            "en": "an apple tart"
+          }
+        },
+        {
+          "t": ".",
+          "punct": true
+        },
+        {
+          "t": "Elle",
+          "g": "it"
+        },
+        {
+          "t": "est",
+          "g": "is"
+        },
+        {
+          "t": "faite",
+          "g": "made"
+        },
+        {
+          "t": "ici",
+          "g": "here"
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— It's lovely! How much is a slice?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Elle",
+          "g": "it"
+        },
+        {
+          "t": "est",
+          "g": "is"
+        },
+        {
+          "t": "très",
+          "g": "very"
+        },
+        {
+          "t": "belle",
+          "g": "beautiful"
+        },
+        {
+          "t": "!",
+          "punct": true
+        },
+        {
+          "t": "C'est",
+          "g": "it is",
+          "card": {
+            "fr": "c'est combien ?",
+            "en": "how much is it?"
+          }
+        },
+        {
+          "t": "combien",
+          "g": "how much",
+          "card": {
+            "fr": "c'est combien ?",
+            "en": "how much is it?"
+          }
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "une",
+          "g": "a",
+          "card": {
+            "fr": "une part",
+            "en": "a slice"
+          }
+        },
+        {
+          "t": "part",
+          "g": "slice",
+          "card": {
+            "fr": "une part",
+            "en": "a slice"
+          }
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Three euros fifty.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Trois",
+          "g": "three"
+        },
+        {
+          "t": "euros",
+          "g": "euros"
+        },
+        {
+          "t": "cinquante",
+          "g": "fifty"
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— OK, one slice. Do you have croissants too?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "D'accord",
+          "g": "OK"
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "une",
+          "g": "one",
+          "card": {
+            "fr": "une part",
+            "en": "a slice"
+          }
+        },
+        {
+          "t": "part",
+          "g": "slice",
+          "card": {
+            "fr": "une part",
+            "en": "a slice"
+          }
+        },
+        {
+          "t": ".",
+          "punct": true
+        },
+        {
+          "t": "Vous",
+          "g": "you",
+          "card": {
+            "fr": "vous avez",
+            "en": "you have, do you have"
+          }
+        },
+        {
+          "t": "avez",
+          "g": "have",
+          "card": {
+            "fr": "vous avez",
+            "en": "you have, do you have"
+          }
+        },
+        {
+          "t": "aussi",
+          "g": "also"
+        },
+        {
+          "t": "des",
+          "g": "some"
+        },
+        {
+          "t": "croissants",
+          "g": "croissants"
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— No, sorry, there are no croissants left.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Non",
+          "g": "no"
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "désolé",
+          "g": "sorry"
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "il",
+          "g": "it",
+          "card": {
+            "fr": "il n'y a plus de",
+            "en": "there is no more, there are no more"
+          }
+        },
+        {
+          "t": "n'y",
+          "g": "not there",
+          "card": {
+            "fr": "il n'y a plus de",
+            "en": "there is no more, there are no more"
+          }
+        },
+        {
+          "t": "a",
+          "g": "has",
+          "card": {
+            "fr": "il n'y a plus de",
+            "en": "there is no more, there are no more"
+          }
+        },
+        {
+          "t": "plus",
+          "g": "more",
+          "card": {
+            "fr": "il n'y a plus de",
+            "en": "there is no more, there are no more"
+          }
+        },
+        {
+          "t": "de",
+          "g": "of",
+          "card": {
+            "fr": "il n'y a plus de",
+            "en": "there is no more, there are no more"
+          }
+        },
+        {
+          "t": "croissants",
+          "g": "croissants"
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Oh, what a pity!",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Oh",
+          "g": "oh"
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "quel",
+          "g": "what",
+          "card": {
+            "fr": "quel dommage !",
+            "en": "what a pity!"
+          }
+        },
+        {
+          "t": "dommage",
+          "g": "pity",
+          "card": {
+            "fr": "quel dommage !",
+            "en": "what a pity!"
+          }
+        },
+        {
+          "t": "!",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— But I have a chocolate pastry. It's nice and hot!",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Mais",
+          "g": "but"
+        },
+        {
+          "t": "j'ai",
+          "g": "I have"
+        },
+        {
+          "t": "un",
+          "g": "a",
+          "card": {
+            "fr": "un pain au chocolat",
+            "en": "a chocolate pastry"
+          }
+        },
+        {
+          "t": "pain",
+          "g": "bread",
+          "card": {
+            "fr": "un pain au chocolat",
+            "en": "a chocolate pastry"
+          }
+        },
+        {
+          "t": "au",
+          "g": "with",
+          "card": {
+            "fr": "un pain au chocolat",
+            "en": "a chocolate pastry"
+          }
+        },
+        {
+          "t": "chocolat",
+          "g": "chocolate",
+          "card": {
+            "fr": "un pain au chocolat",
+            "en": "a chocolate pastry"
+          }
+        },
+        {
+          "t": ".",
+          "punct": true
+        },
+        {
+          "t": "Il",
+          "g": "it"
+        },
+        {
+          "t": "est",
+          "g": "is"
+        },
+        {
+          "t": "tout",
+          "g": "all",
+          "card": {
+            "fr": "tout chaud",
+            "en": "nice and hot, fresh from the oven"
+          }
+        },
+        {
+          "t": "chaud",
+          "g": "hot",
+          "card": {
+            "fr": "tout chaud",
+            "en": "nice and hot, fresh from the oven"
+          }
+        },
+        {
+          "t": "!",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Then two chocolate pastries!",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Alors",
+          "g": "then"
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "deux",
+          "g": "two"
+        },
+        {
+          "t": "pains",
+          "g": "breads",
+          "card": {
+            "fr": "un pain au chocolat",
+            "en": "a chocolate pastry"
+          }
+        },
+        {
+          "t": "au",
+          "g": "with",
+          "card": {
+            "fr": "un pain au chocolat",
+            "en": "a chocolate pastry"
+          }
+        },
+        {
+          "t": "chocolat",
+          "g": "chocolate",
+          "card": {
+            "fr": "un pain au chocolat",
+            "en": "a chocolate pastry"
+          }
+        },
+        {
+          "t": "!",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Very good. Is that all?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Très",
+          "g": "very",
+          "card": {
+            "fr": "très bien",
+            "en": "very good"
+          }
+        },
+        {
+          "t": "bien",
+          "g": "well",
+          "card": {
+            "fr": "très bien",
+            "en": "very good"
+          }
+        },
+        {
+          "t": ".",
+          "punct": true
+        },
+        {
+          "t": "C'est",
+          "g": "it is",
+          "card": {
+            "fr": "c'est tout",
+            "en": "that's all"
+          }
+        },
+        {
+          "t": "tout",
+          "g": "all",
+          "card": {
+            "fr": "c'est tout",
+            "en": "that's all"
+          }
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Yes, that's all, thank you.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Oui",
+          "g": "yes"
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "c'est",
+          "g": "it is",
+          "card": {
+            "fr": "c'est tout",
+            "en": "that's all"
+          }
+        },
+        {
+          "t": "tout",
+          "g": "all",
+          "card": {
+            "fr": "c'est tout",
+            "en": "that's all"
+          }
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "merci",
+          "g": "thank you"
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— That comes to eight euros twenty.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Ça",
+          "g": "that",
+          "card": {
+            "fr": "ça fait",
+            "en": "that comes to"
+          }
+        },
+        {
+          "t": "fait",
+          "g": "makes",
+          "card": {
+            "fr": "ça fait",
+            "en": "that comes to"
+          }
+        },
+        {
+          "t": "huit",
+          "g": "eight"
+        },
+        {
+          "t": "euros",
+          "g": "euros"
+        },
+        {
+          "t": "vingt",
+          "g": "twenty"
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Here are ten euros.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Voilà",
+          "g": "here are"
+        },
+        {
+          "t": "dix",
+          "g": "ten"
+        },
+        {
+          "t": "euros",
+          "g": "euros"
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— And here is your change: one euro eighty.",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Et",
+          "g": "and"
+        },
+        {
+          "t": "voilà",
+          "g": "here is"
+        },
+        {
+          "t": "la",
+          "g": "the",
+          "card": {
+            "fr": "la monnaie",
+            "en": "the change (coins)"
+          }
+        },
+        {
+          "t": "monnaie",
+          "g": "change",
+          "card": {
+            "fr": "la monnaie",
+            "en": "the change (coins)"
+          }
+        },
+        {
+          "t": ":",
+          "punct": true
+        },
+        {
+          "t": "un",
+          "g": "one"
+        },
+        {
+          "t": "euro",
+          "g": "euro"
+        },
+        {
+          "t": "quatre-vingts",
+          "g": "eighty"
+        },
+        {
+          "t": ".",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Can I have a bag?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Je",
+          "g": "I",
+          "card": {
+            "fr": "je peux",
+            "en": "I can, can I"
+          }
+        },
+        {
+          "t": "peux",
+          "g": "can",
+          "card": {
+            "fr": "je peux",
+            "en": "I can, can I"
+          }
+        },
+        {
+          "t": "avoir",
+          "g": "have"
+        },
+        {
+          "t": "un",
+          "g": "a",
+          "card": {
+            "fr": "un sac",
+            "en": "a bag"
+          }
+        },
+        {
+          "t": "sac",
+          "g": "bag",
+          "card": {
+            "fr": "un sac",
+            "en": "a bag"
+          }
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Of course. Are you on holiday?",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Bien",
+          "g": "well",
+          "card": {
+            "fr": "bien sûr",
+            "en": "of course"
+          }
+        },
+        {
+          "t": "sûr",
+          "g": "sure",
+          "card": {
+            "fr": "bien sûr",
+            "en": "of course"
+          }
+        },
+        {
+          "t": ".",
+          "punct": true
+        },
+        {
+          "t": "Vous",
+          "g": "you"
+        },
+        {
+          "t": "êtes",
+          "g": "are"
+        },
+        {
+          "t": "en",
+          "g": "on",
+          "card": {
+            "fr": "en vacances",
+            "en": "on holiday"
+          }
+        },
+        {
+          "t": "vacances",
+          "g": "holiday",
+          "card": {
+            "fr": "en vacances",
+            "en": "on holiday"
+          }
+        },
+        {
+          "t": "?",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Yes, for a week. I love French bread!",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Oui",
+          "g": "yes"
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "une",
+          "g": "a",
+          "card": {
+            "fr": "une semaine",
+            "en": "a week"
+          }
+        },
+        {
+          "t": "semaine",
+          "g": "week",
+          "card": {
+            "fr": "une semaine",
+            "en": "a week"
+          }
+        },
+        {
+          "t": ".",
+          "punct": true
+        },
+        {
+          "t": "J'adore",
+          "g": "I love",
+          "card": {
+            "fr": "j'adore",
+            "en": "I love"
+          }
+        },
+        {
+          "t": "le",
+          "g": "the"
+        },
+        {
+          "t": "pain",
+          "g": "bread"
+        },
+        {
+          "t": "français",
+          "g": "French"
+        },
+        {
+          "t": "!",
+          "punct": true
+        }
+      ]
+    },
+    {
+      "en": "— Thank you! Have a good day, and enjoy your food!",
+      "tokens": [
+        {
+          "t": "—",
+          "punct": true
+        },
+        {
+          "t": "Merci",
+          "g": "thank you"
+        },
+        {
+          "t": "!",
+          "punct": true
+        },
+        {
+          "t": "Bonne",
+          "g": "good",
+          "card": {
+            "fr": "bonne journée",
+            "en": "have a good day"
+          }
+        },
+        {
+          "t": "journée",
+          "g": "day",
+          "card": {
+            "fr": "bonne journée",
+            "en": "have a good day"
+          }
+        },
+        {
+          "t": ",",
+          "punct": true
+        },
+        {
+          "t": "et",
+          "g": "and"
+        },
+        {
+          "t": "bon",
+          "g": "good",
+          "card": {
+            "fr": "bon appétit",
+            "en": "enjoy your meal"
+          }
+        },
+        {
+          "t": "appétit",
+          "g": "appetite",
+          "card": {
+            "fr": "bon appétit",
+            "en": "enjoy your meal"
+          }
+        },
+        {
+          "t": "!",
+          "punct": true
+        }
+      ]
+    }
+  ],
+  "keyWords": [
+    {
+      "fr": "une baguette",
+      "en": "a baguette",
+      "example": "Une baguette, s'il vous plaît."
+    },
+    {
+      "fr": "bien cuite",
+      "en": "well baked",
+      "example": "Une baguette bien cuite."
+    },
+    {
+      "fr": "autre chose ?",
+      "en": "anything else?",
+      "example": "Voilà. Autre chose ?"
+    },
+    {
+      "fr": "un pain au chocolat",
+      "en": "a chocolate pastry",
+      "example": "Je voudrais un pain au chocolat."
+    },
+    {
+      "fr": "tout chaud",
+      "en": "nice and hot, fresh from the oven",
+      "example": "Le pain est tout chaud."
+    },
+    {
+      "fr": "c'est tout",
+      "en": "that's all",
+      "example": "C'est tout, merci."
+    },
+    {
+      "fr": "la monnaie",
+      "en": "the change (coins)",
+      "example": "Voilà la monnaie."
+    },
+    {
+      "fr": "bon appétit",
+      "en": "enjoy your meal",
+      "example": "Bon appétit !"
+    }
+  ]
+}
