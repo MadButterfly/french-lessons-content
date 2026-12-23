@@ -171,7 +171,7 @@
       ]
     },
     {
-      "en": "— Thank you. What time is it?",
+      "startsPart": true, "en": "— Thank you. What time is it?",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Merci", "g": "thank you" },

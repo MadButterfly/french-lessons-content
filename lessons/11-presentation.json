@@ -175,7 +175,7 @@
       ]
     },
     {
-      "en": "— You speak French well!",
+      "startsPart": true, "en": "— You speak French well!",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Vous", "g": "you", "card": {"fr": "vous parlez bien français", "en": "you speak French well"} },
