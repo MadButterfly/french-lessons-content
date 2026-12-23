@@ -256,7 +256,7 @@
       ]
     },
     {
-      "en": "— Two hot chocolates, please.",
+      "startsPart": true, "en": "— Two hot chocolates, please.",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Deux", "g": "two" },

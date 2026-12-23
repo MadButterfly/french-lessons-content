@@ -249,7 +249,7 @@
       ]
     },
     {
-      "en": "— Is everything all right?",
+      "startsPart": true, "en": "— Is everything all right?",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Tout", "g": "very", "card": {"fr": "tout se passe bien ?", "en": "is everything all right?"} },

@@ -269,7 +269,7 @@
       ]
     },
     {
-      "en": "— Excuse me, the machine isn't working. Can I buy a ticket here?",
+      "startsPart": true, "en": "— Excuse me, the machine isn't working. Can I buy a ticket here?",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Excusez-moi", "g": "excuse me", "card": {"fr": "excusez-moi", "en": "excuse me"} },

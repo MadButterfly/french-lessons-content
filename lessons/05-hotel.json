@@ -276,7 +276,7 @@
       ]
     },
     {
-      "en": "— Hello! Excuse me, there are no towels in my room.",
+      "startsPart": true, "en": "— Hello! Excuse me, there are no towels in my room.",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Bonjour", "g": "hello" },

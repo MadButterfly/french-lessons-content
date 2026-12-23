@@ -500,7 +500,7 @@
       ]
     },
     {
-      "en": "— OK, one slice. Do you have croissants too?",
+      "startsPart": true, "en": "— OK, one slice. Do you have croissants too?",
       "tokens": [
         {
           "t": "—",

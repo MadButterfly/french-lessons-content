@@ -54,6 +54,7 @@ class Rules(unittest.TestCase):
     def test_min_known_words(self): self.expect(lambda l: l["unlock"].update(minKnownWords=3), "minKnownWords")
     def test_level(self): self.expect(lambda l: l.update(level="B2"), "level")
     def test_type(self): self.expect(lambda l: l.update(type="song"), "type")
+    def test_first_line_marked(self): self.expect(lambda l: l["lines"][0].update(startsPart=True), "startsPart")
     def test_unknown_field(self): self.expect(lambda l: l.update(titel="x"), "titel")
     def test_missing_field(self): self.expect(lambda l: l.pop("topic"), "topic")
     def test_wrong_kind_of_value(self): self.expect(lambda l: l.update(title=5), "title")

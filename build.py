@@ -18,7 +18,7 @@ MAX_BYTES = 2 * 1024 * 1024  # the app refuses anything bigger
 LESSON = {"id": (str, True), "order": (int, True), "type": (str, True), "title": (str, True), "topic": (str, True),
           "level": (str, True), "unlock": (dict, True), "lines": (list, True), "keyWords": (list, True)}
 UNLOCK = {"afterLesson": ((str, type(None)), False), "minKnownWords": (int, False)}
-LINE = {"en": (str, True), "tokens": (list, True)}
+LINE = {"en": (str, True), "tokens": (list, True), "startsPart": (bool, False)}
 TOKEN = {"t": (str, True), "g": ((str, type(None)), False), "punct": (bool, False), "card": ((dict, type(None)), False)}
 CARD = {"fr": (str, True), "en": (str, True)}
 KEY_WORD = {"fr": (str, True), "en": (str, True), "example": (str, True)}
@@ -124,6 +124,8 @@ def check(lessons):
         for s in [l["title"], l["topic"]] + [k["example"] for k in l["keyWords"]]:
             if re.search(r" [!?:;]", s):
                 out.append(f"{name}: '{s}' needs a no-break space before ! ? : ;")
+        if l["lines"] and l["lines"][0].get("startsPart"):
+            out.append(f"{name}: the first line always starts a part, so leave startsPart out of it")
         tokens = [t for line in l["lines"] for t in line["tokens"]]
         for t in tokens:
             if not t.get("punct") and not (t.get("g") or "").strip() and not t.get("card"):

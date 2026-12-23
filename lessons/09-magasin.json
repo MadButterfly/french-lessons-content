@@ -191,7 +191,7 @@
       ]
     },
     {
-      "en": "— Great! And this scarf, is it silk?",
+      "startsPart": true, "en": "— Great! And this scarf, is it silk?",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Super", "g": "great" },

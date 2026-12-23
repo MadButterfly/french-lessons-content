@@ -237,7 +237,7 @@
       ]
     },
     {
-      "en": "— Hello! How much are the strawberries?",
+      "startsPart": true, "en": "— Hello! How much are the strawberries?",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Bonjour", "g": "hello" },

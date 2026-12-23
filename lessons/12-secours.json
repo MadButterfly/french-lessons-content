@@ -255,7 +255,7 @@
       ]
     },
     {
-      "en": "— Hello. I've lost my passport. Or maybe it was stolen.",
+      "startsPart": true, "en": "— Hello. I've lost my passport. Or maybe it was stolen.",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Bonjour", "g": "hello" },

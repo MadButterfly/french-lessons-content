@@ -204,7 +204,7 @@
       ]
     },
     {
-      "en": "— Hello, madam!",
+      "startsPart": true, "en": "— Hello, madam!",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Bonjour", "g": "hello" },

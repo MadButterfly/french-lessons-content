@@ -179,7 +179,7 @@
       ]
     },
     {
-      "en": "— Excuse me, sir, I'm lost. Where are we?",
+      "startsPart": true, "en": "— Excuse me, sir, I'm lost. Where are we?",
       "tokens": [
         { "t": "—", "punct": true },
         { "t": "Pardon", "g": "sorry" },
